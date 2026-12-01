@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portfólio — Lucas de Salles Camilo</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+    <!-- Nosso CSS customizado (sempre DEPOIS do Bootstrap) -->
+    <link rel="stylesheet" href="estilo.css"/>
+  </head>
+  <body>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+    <nav class="navbar navbar-expand-lg navbar-portfolio fixed-top">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold fs-5 text-primary" href="#inicio">
+          &lt;Lucas Salles /&gt;
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <!-- Botão Dark / Light Mode -->
+          <button
+            type="button"
+            id="btn-tema"
+            class="btn btn-social rounded-circle p-2 lh-1"
+            title="Alternar tema claro/escuro"
+            aria-label="Alternar tema claro/escuro"
+          >
+            <i class="bi bi-moon-stars-fill fs-5" id="icone-tema"></i>
+          </button>
+
+          <!-- Botão hamburguer — aparece só no mobile -->
+          <button
+            class="navbar-toggler border-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <i class="bi bi-list fs-4" style="color: var(--texto);"></i>
+          </button>
+        </div>
+
+        <!-- Links — colapsam no mobile -->
+        <div class="collapse navbar-collapse order-lg-2 me-lg-3" id="menu">
+          <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item"><a class="nav-link fw-medium text-primary" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link fw-medium text-suave" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link fw-medium text-suave" href="#projetos">Projetos</a></li>
+            <li class="nav-item"><a class="nav-link fw-medium text-suave" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link fw-medium text-suave" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       HERO — APRESENTAÇÃO
+  ══════════════════════════════════════════════════════ -->
+    <section class="hero bg-fundo" id="inicio">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <!-- Coluna de texto -->
+          <div class="col-12 col-lg-7 order-2 order-lg-1">
+
+            <!-- Badge de saudação (componente Badge do Bootstrap) -->
+            <span class="badge rounded-pill badge-suave mb-3 fs-6 fw-medium px-3 py-2">
+              👋 Olá, mundo!
+            </span>
+
+            <h1 class="hero-nome text-titulo mt-2">
+              Eu sou<br>
+              <span class="text-primary">Lucas de Salles Camilo</span>
+            </h1>
+
+            <p class="lead text-suave mt-3">
+              Estudante de tecnologia e desenvolvedor apaixonado por criar interfaces claras,
+              responsivas e funcionais — unindo front-end, back-end e bancos de dados.
+            </p>
+
+            <!-- Redes sociais — botões circulares do Bootstrap -->
+            <div class="d-flex gap-3 mt-4">
+              <a
+                href="https://github.com/lucassalles-debug"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/lucasdesallescamilo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="LinkedIn"
+              >
+                <i class="bi bi-linkedin fs-5"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/lucas.salles_7?igsh=MW9rbzBteWUzZWtp&utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="Instagram"
+              >
+                <i class="bi bi-instagram fs-5"></i>
+              </a>
+              <a
+                href="mailto:lucas.salles@sempreceub.com"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="E-mail"
+              >
+                <i class="bi bi-envelope-fill fs-5"></i>
+              </a>
+            </div>
+
+            <!-- Botões de ação — btn-primary e btn-outline-primary do Bootstrap -->
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#projetos" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">
+                <i class="bi bi-grid-1x2-fill me-2"></i>Ver Projetos
+              </a>
+              <a href="#contato" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-semibold">
+                <i class="bi bi-chat-dots-fill me-2"></i>Falar Comigo
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Coluna da foto -->
+          <div class="col-12 col-lg-5 order-1 order-lg-2 text-center">
+            <img
+              src="assets/img/user1.jpeg"
+              alt="Foto de perfil de Lucas de Salles Camilo"
+              class="foto-perfil mx-auto"
+            />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       SOBRE MIM
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="sobre">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-titulo fs-3">Sobre Mim</h2>
+
+        <div class="row g-4 align-items-center">
+
+          <!-- Foto -->
+          <div class="col-12 col-md-5">
+            <img
+              src="assets/img/user2.jpeg"
+              alt="Lucas de Salles Camilo"
+              class="img-fluid rounded-4 w-100 foto-sobre"
+            />
+          </div>
+
+          <!-- Card de texto + stats -->
+          <div class="col-12 col-md-7">
+            <div class="card card-dark rounded-4 p-4">
+              <h3 class="fw-bold text-titulo mb-3">Desenvolvedor &amp; Estudante no UniCEUB</h3>
+
+              <p class="text-suave lh-lg">
+                Olá! Sou Lucas de Salles Camilo, estudante de Desenvolvimento de Interfaces no UniCEUB
+                e entusiasta de tecnologia. Gosto de transformar ideias em páginas e sistemas
+                organizados, leves e agradáveis de usar.
+              </p>
+              <p class="text-suave lh-lg mt-2">
+                No front-end trabalho com HTML5, CSS3, Bootstrap, JavaScript e prototipagem no Figma.
+                Também desenvolvo com C# e Python e trabalho com bancos de dados relacionais
+                usando SQL Server, PostgreSQL e MySQL Workbench.
+              </p>
+
+              <div class="row g-3 mt-2">
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">4+</div>
+                    <small class="text-suave">Projetos</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">13</div>
+                    <small class="text-suave">Tecnologias</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">2026</div>
+                    <small class="text-suave">UniCEUB</small>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       PROJETOS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="projetos">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-titulo fs-3">Meus Projetos</h2>
+
+        <div class="row g-4">
+
+          <!-- Projeto Pessoal: Página de Receita -->
+          <div class="col-12 col-md-6">
+            <div class="card card-dark h-100 rounded-4 overflow-hidden">
+              <div class="card-topo topo-pessoal position-relative">
+                <span class="badge rounded-pill badge-projeto position-absolute top-0 end-0 m-3">
+                  Projeto Pessoal
+                </span>
+                <i class="bi bi-cup-hot-fill"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 fw-bold text-titulo mb-2">Página de Receita — Cupcake de Café</h3>
+                <p class="text-suave small flex-grow-1 mb-3">
+                  Projeto pessoal desenvolvido para praticar estrutura semântica em HTML5 e estilização
+                  personalizada com CSS3, tipografia Google Fonts e card centralizado de receita.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">Google Fonts</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 d-flex justify-content-between align-items-center">
+                <span class="small text-suave"><i class="bi bi-stars me-1 text-primary"></i>Autoral</span>
+                <a
+                  href="projetos/projeto-receitas/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary rounded-pill px-3 fw-semibold"
+                >
+                  Abrir Projeto <i class="bi bi-box-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projeto de Sala 1: Prison Break -->
+          <div class="col-12 col-md-6">
+            <div class="card card-dark h-100 rounded-4 overflow-hidden">
+              <div class="card-topo topo-serie position-relative">
+                <span class="badge rounded-pill badge-projeto position-absolute top-0 end-0 m-3">
+                  Projeto de Sala
+                </span>
+                <i class="bi bi-tv-fill"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 fw-bold text-titulo mb-2">Prison Break — Entre Grades e Liberdade</h3>
+                <p class="text-suave small flex-grow-1 mb-3">
+                  Página temática sobre a série Prison Break com navegação fixa, cards de personagens,
+                  linha das temporadas, breadcrumb e carrossel de imagens responsivo.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">Bootstrap 5</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 d-flex justify-content-between align-items-center">
+                <span class="small text-suave"><i class="bi bi-journal-code me-1 text-primary"></i>Atividade Série</span>
+                <a
+                  href="../Atividades/projeto-prison%20break/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary rounded-pill px-3 fw-semibold"
+                >
+                  Abrir Projeto <i class="bi bi-box-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projeto de Sala 2: Velozes & Furiosos -->
+          <div class="col-12 col-md-6">
+            <div class="card card-dark h-100 rounded-4 overflow-hidden">
+              <div class="card-topo topo-filme position-relative">
+                <span class="badge rounded-pill badge-projeto position-absolute top-0 end-0 m-3">
+                  Projeto de Sala
+                </span>
+                <i class="bi bi-film"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 fw-bold text-titulo mb-2">Velozes &amp; Furiosos: A Saga</h3>
+                <p class="text-suave small flex-grow-1 mb-3">
+                  Página informativa sobre a franquia de filmes Velozes &amp; Furiosos com origem,
+                  fases da saga, linha do tempo completa, elenco e responsividade em CSS puro.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">Flexbox &amp; Grid</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 d-flex justify-content-between align-items-center">
+                <span class="small text-suave"><i class="bi bi-journal-code me-1 text-primary"></i>Atividade Filme</span>
+                <a
+                  href="../Atividades/projeto-velozes-furiosos/index.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary rounded-pill px-3 fw-semibold"
+                >
+                  Abrir Projeto <i class="bi bi-box-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projeto de Sala 3: Design System LATAM -->
+          <div class="col-12 col-md-6">
+            <div class="card card-dark h-100 rounded-4 overflow-hidden">
+              <div class="card-topo topo-figma position-relative">
+                <span class="badge rounded-pill badge-projeto position-absolute top-0 end-0 m-3">
+                  Projeto de Sala
+                </span>
+                <i class="bi bi-palette2"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 fw-bold text-titulo mb-2">Design System LATAM (Figma)</h3>
+                <p class="text-suave small flex-grow-1 mb-3">
+                  Sistema de design e protótipo desktop/mobile criado no Figma com tokens de cores
+                  (Light/Dark), escala tipográfica, botões, switches e telas de Login e Perfil.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge badge-tech">Figma</span>
+                  <span class="badge badge-tech">Design System</span>
+                  <span class="badge badge-tech">UI/UX</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 d-flex justify-content-between align-items-center">
+                <span class="small text-suave"><i class="bi bi-vector-pen me-1 text-primary"></i>Protótipo Figma</span>
+                <a
+                  href="https://www.figma.com/design/q1qeJNicp705MDipyU1Gmi/Sem-t%C3%ADtulo?node-id=0-1&t=1COTrdu3j5mHBl6D-1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-primary rounded-pill px-3 fw-semibold"
+                >
+                  Abrir no Figma <i class="bi bi-box-arrow-up-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="skills">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-titulo fs-3">Tecnologias &amp; Skills</h2>
+
+        <div class="row g-3">
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-filetype-html"></i></div>
+              <div class="fw-semibold text-titulo small">HTML5</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Semântico</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-filetype-css"></i></div>
+              <div class="fw-semibold text-titulo small">CSS3</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Flexbox &amp; Grid</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-bootstrap-fill"></i></div>
+              <div class="fw-semibold text-titulo small">Bootstrap</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Grid &amp; Componentes</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-filetype-js"></i></div>
+              <div class="fw-semibold text-titulo small">JavaScript</div>
+              <div class="text-suave" style="font-size: 0.75rem;">DOM &amp; Eventos</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 72%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-filetype-cs"></i></div>
+              <div class="fw-semibold text-titulo small">C#</div>
+              <div class="text-suave" style="font-size: 0.75rem;">POO &amp; Back-end</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-filetype-py"></i></div>
+              <div class="fw-semibold text-titulo small">Python</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Lógica &amp; Scripts</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-database-fill"></i></div>
+              <div class="fw-semibold text-titulo small">SQL Workbench</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Modelagem &amp; MySQL</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 78%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-server"></i></div>
+              <div class="fw-semibold text-titulo small">SQL Server</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Banco Relacional</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 74%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-hdd-stack-fill"></i></div>
+              <div class="fw-semibold text-titulo small">PostgreSQL</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Queries &amp; Dados</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 74%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-palette-fill"></i></div>
+              <div class="fw-semibold text-titulo small">Figma</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Prototipagem</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 78%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-code-square"></i></div>
+              <div class="fw-semibold text-titulo small">VS Code</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Editor de Código</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-window-desktop"></i></div>
+              <div class="fw-semibold text-titulo small">Visual Studio</div>
+              <div class="text-suave" style="font-size: 0.75rem;">IDE .NET &amp; C#</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2 text-primary"><i class="bi bi-git"></i></div>
+              <div class="fw-semibold text-titulo small">Git &amp; GitHub</div>
+              <div class="text-suave" style="font-size: 0.75rem;">Controle de Versão</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 78%"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       FORMULÁRIO DE CONTATO
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="contato">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-titulo fs-3">Vamos Conversar?</h2>
+
+        <!-- Alert Bootstrap — aparece via JS quando há erros -->
+        <div id="alerta-erro" class="alert alert-danger d-flex align-items-center gap-2 d-none" role="alert">
+          <i class="bi bi-exclamation-triangle-fill"></i>
+          <span>Revise os campos destacados antes de enviar.</span>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <div class="card card-dark rounded-4 p-4 p-md-5">
+              <form id="form-contato" novalidate>
+                <div class="row g-3">
+
+                  <div class="col-12 col-md-6">
+                    <label for="campo-nome" class="form-label text-suave fw-semibold">Nome *</label>
+                    <input type="text" class="form-control" id="campo-nome" placeholder="Seu nome"/>
+                    <div class="text-danger small d-none mt-1" id="erro-nome">
+                      <i class="bi bi-x-circle"></i> Informe seu nome.
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="campo-email" class="form-label text-suave fw-semibold">E-mail *</label>
+                    <input type="email" class="form-control" id="campo-email" placeholder="seuemail@exemplo.com"/>
+                    <div class="text-danger small d-none mt-1" id="erro-email">
+                      <i class="bi bi-x-circle"></i> Informe um e-mail válido.
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="campo-assunto" class="form-label text-suave fw-semibold">Assunto *</label>
+                    <input type="text" class="form-control" id="campo-assunto" placeholder="Do que se trata?"/>
+                    <div class="text-danger small d-none mt-1" id="erro-assunto">
+                      <i class="bi bi-x-circle"></i> Informe o assunto.
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="campo-mensagem" class="form-label text-suave fw-semibold">Mensagem *</label>
+                    <textarea class="form-control" id="campo-mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                    <div class="text-danger small d-none mt-1" id="erro-mensagem">
+                      <i class="bi bi-x-circle"></i> Escreva sua mensagem (mínimo 10 caracteres).
+                    </div>
+                  </div>
+
+                  <div class="col-12 text-center pt-2">
+                    <button
+                      type="button"
+                      id="btn-whatsapp"
+                      class="btn btn-primary rounded-pill px-4 py-2 fw-semibold me-2 mb-2"
+                    >
+                      <i class="bi bi-whatsapp me-2"></i>Enviar pelo WhatsApp
+                    </button>
+                    <button
+                      type="button"
+                      id="btn-email"
+                      class="btn btn-outline-primary rounded-pill px-4 py-2 fw-semibold mb-2"
+                    >
+                      <i class="bi bi-envelope-fill me-2"></i>Enviar por E-mail
+                    </button>
+                  </div>
+
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       FOOTER — utilitários Bootstrap + border-top
+  ══════════════════════════════════════════════════════ -->
+    <footer class="py-5 border-top bg-superficie" style="border-color: var(--borda) !important;">
+      <div class="container">
+        <div class="row align-items-center justify-content-between g-4 text-center text-md-start">
+
+          <div class="col-12 col-md-auto">
+            <span class="fs-5 fw-bold text-primary">&lt;Lucas Salles /&gt;</span>
+            <p class="text-suave small mt-1 mb-0">Desenvolvedor &amp; Estudante — UniCEUB</p>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-4 mb-0">
+              <li><a href="#inicio" class="text-suave small">Início</a></li>
+              <li><a href="#sobre" class="text-suave small">Sobre</a></li>
+              <li><a href="#projetos" class="text-suave small">Projetos</a></li>
+              <li><a href="#skills" class="text-suave small">Skills</a></li>
+              <li><a href="#contato" class="text-suave small">Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <div class="d-flex justify-content-center gap-3">
+              <a
+                href="https://github.com/lucassalles-debug"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/lucasdesallescamilo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="LinkedIn"
+              >
+                <i class="bi bi-linkedin fs-5"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/lucas.salles_7?igsh=MW9rbzBteWUzZWtp&utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="Instagram"
+              >
+                <i class="bi bi-instagram fs-5"></i>
+              </a>
+              <a
+                href="mailto:lucas.salles@sempreceub.com"
+                class="btn btn-social rounded-circle p-2 lh-1"
+                title="E-mail"
+              >
+                <i class="bi bi-envelope-fill fs-5"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <hr style="border-color: var(--borda);">
+        <p class="text-center text-suave small mb-0">
+          © 2026 Lucas de Salles Camilo. Feito com <i class="bi bi-heart-fill text-danger mx-1"></i> usando HTML, CSS, Bootstrap &amp; JS.
+        </p>
+      </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>

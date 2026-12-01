@@ -1,0 +1,332 @@
+/* ══════════════════════════════════════════════════════════════════
+   PORTFÓLIO PESSOAL — estilo.css
+   Tema claro e suave para complementar o Bootstrap 5.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ─── VARIÁVEIS DE COR (tema claro e suave) ─────────────────────── */
+:root {
+  --cor-primaria:       #5c7cfa;
+  --cor-primaria-hover: #4c6ef5;
+  --cor-secundaria:     #74c0fc;
+  --cor-destaque:       #a5b4fc;
+  --cor-erro:           #e06c75;
+
+  --fundo:           #f5f7fb;
+  --superficie:      #ffffff;
+  --superficie-alta: #f8faff;
+  --borda:           #e2e8f0;
+
+  --texto:       #1e293b;
+  --texto-suave: #64748b;
+
+  --bs-primary:     #5c7cfa;
+  --bs-primary-rgb: 92, 124, 250;
+}
+
+/* ─── MODO DARK SUAVE ───────────────────────────────────────────── */
+:root[data-theme="dark"] {
+  --cor-primaria:       #7c93ff;
+  --cor-primaria-hover: #6c83f7;
+  --cor-secundaria:     #74c0fc;
+  --cor-erro:           #ff7b89;
+
+  --fundo:           #111522;
+  --superficie:      #181d2f;
+  --superficie-alta: #20273d;
+  --borda:           #2c3552;
+
+  --texto:       #e6ebf5;
+  --texto-suave: #9aa7c2;
+
+  --bs-primary:     #7c93ff;
+  --bs-primary-rgb: 124, 147, 255;
+}
+
+/* ─── BASE ──────────────────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ─── CLASSES UTILITÁRIAS DO TEMA ───────────────────────────────── */
+.bg-fundo      { background-color: var(--fundo) !important; }
+.bg-superficie { background-color: var(--superficie) !important; }
+.text-titulo   { color: var(--texto) !important; }
+.text-suave    { color: var(--texto-suave) !important; }
+.text-primary  { color: var(--cor-primaria) !important; }
+.bg-primary    { background-color: var(--cor-primaria) !important; }
+
+/* ─── BOTÕES E BADGES SUAVES ────────────────────────────────────── */
+.btn-primary {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--cor-primaria-hover);
+  border-color: var(--cor-primaria-hover);
+}
+
+.btn-outline-primary {
+  color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: #ffffff;
+}
+
+.badge-suave {
+  background-color: rgba(92, 124, 250, 0.12);
+  color: var(--cor-primaria);
+  border: 1px solid rgba(92, 124, 250, 0.22);
+}
+
+.btn-social {
+  color: var(--texto-suave);
+  background-color: var(--superficie);
+  border: 1px solid var(--borda);
+  transition: all 0.2s ease;
+}
+
+.btn-social:hover {
+  color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  background-color: rgba(92, 124, 250, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ─── CARDS REUTILIZÁVEIS ───────────────────────────────────────── */
+.card-dark {
+  background-color: var(--superficie);
+  border: 1px solid var(--borda);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-dark:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(92, 124, 250, 0.1);
+}
+
+/* Card de estatística (Sobre Mim) */
+.card-stat {
+  background-color: var(--superficie-alta);
+  border-color: var(--borda) !important;
+}
+
+/* Card de skill */
+.card-skill {
+  background-color: var(--superficie-alta);
+  border: 1px solid var(--borda);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card-skill:hover {
+  transform: translateY(-3px);
+  border-color: rgba(92, 124, 250, 0.45);
+}
+
+/* Footer do card de projeto */
+.card-footer-dark {
+  background-color: var(--superficie-alta);
+  border-top: 1px solid var(--borda);
+}
+
+/* ─── NAVBAR ────────────────────────────────────────────────────── */
+.navbar-portfolio {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--borda);
+}
+
+.navbar-portfolio .nav-link:hover {
+  color: var(--cor-primaria) !important;
+}
+
+/* ─── HERO ──────────────────────────────────────────────────────── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.foto-perfil {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--superficie);
+  box-shadow: 0 16px 40px rgba(92, 124, 250, 0.18);
+  outline: 3px solid rgba(92, 124, 250, 0.35);
+}
+
+.foto-sobre {
+  border: 1px solid var(--borda);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.hero-nome {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+@media (min-width: 992px) {
+  .foto-perfil { width: 340px; height: 340px; }
+  .hero        { padding-top: 88px; }
+}
+
+@media (max-width: 575px) {
+  .hero-nome { font-size: 2.5rem; }
+}
+
+/* ─── TÍTULO DE SEÇÃO (linha colorida embaixo) ──────────────────── */
+.titulo-secao {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  margin-bottom: 2rem;
+}
+
+.titulo-secao::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 48px; height: 4px;
+  background: linear-gradient(90deg, var(--cor-primaria), var(--cor-secundaria));
+  border-radius: 99px;
+}
+
+/* ─── TOPO DO CARD DE PROJETO ───────────────────────────────────── */
+.card-topo {
+  height: 160px;
+  background: linear-gradient(135deg, #dbe4ff, #e7f5ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: var(--cor-primaria);
+}
+
+.topo-pessoal {
+  background: linear-gradient(135deg, #fff0e6, #fde2e4);
+  color: #c9646b;
+}
+
+.topo-serie {
+  background: linear-gradient(135deg, #e0e7ff, #e8f1ff);
+  color: #4c6ef5;
+}
+
+.topo-filme {
+  background: linear-gradient(135deg, #e3fafc, #e6fcf5);
+  color: #2b8a88;
+}
+
+.topo-figma {
+  background: linear-gradient(135deg, #f3e8ff, #fce7f3);
+  color: #7c3aed;
+}
+
+.badge-projeto {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: var(--texto);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.45em 0.85em;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.badge-tech {
+  background-color: rgba(92, 124, 250, 0.1);
+  color: var(--cor-primaria);
+  font-weight: 500;
+  padding: 0.45em 0.75em;
+  border-radius: 99px;
+}
+
+/* ─── FORMULÁRIO ────────────────────────────────────────────────── */
+.form-control {
+  background-color: var(--superficie-alta);
+  border-color: var(--borda);
+  color: var(--texto);
+}
+
+.form-control:focus {
+  background-color: var(--superficie);
+  border-color: var(--cor-primaria);
+  box-shadow: 0 0 0 0.2rem rgba(92, 124, 250, 0.18);
+  color: var(--texto);
+}
+
+/* ─── CAMPO INVÁLIDO ────────────────────────────────────────────── */
+.campo-invalido {
+  border-color: var(--cor-erro) !important;
+  background-color: #fff5f5 !important;
+}
+
+/* ─── AJUSTES DE COMPONENTES NO DARK MODE ───────────────────────── */
+:root[data-theme="dark"] .navbar-portfolio {
+  background-color: rgba(17, 21, 34, 0.92) !important;
+}
+
+:root[data-theme="dark"] .card-dark {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+:root[data-theme="dark"] .card-dark:hover {
+  box-shadow: 0 12px 30px rgba(124, 147, 255, 0.14);
+}
+
+:root[data-theme="dark"] .foto-perfil {
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="dark"] .topo-pessoal {
+  background: linear-gradient(135deg, #2b2129, #38252d);
+  color: #f4a2a8;
+}
+
+:root[data-theme="dark"] .topo-serie {
+  background: linear-gradient(135deg, #1d2542, #243054);
+  color: #8fa6ff;
+}
+
+:root[data-theme="dark"] .topo-filme {
+  background: linear-gradient(135deg, #182e34, #1b3a3a);
+  color: #66d9d6;
+}
+
+:root[data-theme="dark"] .topo-figma {
+  background: linear-gradient(135deg, #291e3e, #36203b);
+  color: #c4a7ff;
+}
+
+:root[data-theme="dark"] .badge-projeto {
+  background-color: rgba(17, 21, 34, 0.88);
+  color: var(--texto);
+}
+
+:root[data-theme="dark"] .badge-tech {
+  background-color: rgba(124, 147, 255, 0.16);
+  color: #b4c2ff;
+}
+
+:root[data-theme="dark"] .form-control::placeholder {
+  color: var(--texto-suave);
+}
+
+:root[data-theme="dark"] .campo-invalido {
+  background-color: rgba(255, 123, 137, 0.1) !important;
+}
