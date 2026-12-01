@@ -4,7 +4,7 @@ Projeto final desenvolvido em sala de aula para apresentar minha trajetória, ha
 
 ## Link do site publicado
 
-**GitHub Pages:** https://igorpereiradj.github.io/portfolio-igor-pereira/
+**GitHub Pages:** https://igorpereiradj.github.io/Portfolio-Igor-Pereira/
 
 ## Projetos apresentados
 
@@ -16,23 +16,11 @@ Projeto final desenvolvido em sala de aula para apresentar minha trajetória, ha
 
 - [Página de filme](https://github.com/igorpereiradj/dev-web-2026/blob/main/Igor%20Pereira/Atividades/Filme%20Favorito/index%20(2).html)
 - [Página de série](https://github.com/igorpereiradj/dev-web-2026/blob/main/Igor%20Pereira/Atividades/atividade-serie/index%20(1).html)
+- [Página do Figma](https://www.figma.com/design/G5DG6ek4IlJ06h7aJvDpSR/Sem-t%C3%ADtulo?node-id=10-144)
 
 ## Tecnologias
 
 HTML5, CSS3, Bootstrap 5, JavaScript, SQL, Git e GitHub.
-
-## Funcionalidades JavaScript
-
-- Validação de nome, assunto e mensagem obrigatórios.
-- Validação de e-mail com presença do caractere `@`.
-- Validação de mensagem com no mínimo 10 caracteres.
-- Envio da mensagem para WhatsApp usando `window.open` e `encodeURIComponent`.
-- Abertura do Gmail com destinatário, assunto e mensagem preenchidos.
-- Fechamento automático do menu mobile ao selecionar uma seção.
-
-## Como executar localmente
-
-Abra o arquivo `index.html` no navegador. O número do WhatsApp já está configurado em `script.js` com DDI e DDD. O botão de e-mail abre o Gmail; é necessário estar logado e clicar em **Enviar** na janela que abrir.
 
 ## Autor
 
