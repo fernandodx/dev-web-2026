@@ -11,8 +11,12 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
     <!-- Nosso CSS customizado (sempre DEPOIS do Bootstrap) -->
     <link rel="stylesheet" href="estilo.css"/>
+    <!-- Aplica o tema salvo antes de renderizar (evita piscar) -->
+    <script>
+      try { document.documentElement.setAttribute('data-theme', localStorage.getItem('tema') === 'light' ? 'light' : 'dark'); } catch (e) {}
+    </script>
   </head>
-  <body>
+  <body data-bs-spy="scroll" data-bs-target="#menu" data-bs-root-margin="0px 0px -40%" tabindex="0">
 
 
     <!-- ══════════════════════════════════════════════════════
@@ -22,7 +26,7 @@
       <div class="container">
 
         <a class="navbar-brand fw-bold fs-5 text-primary" href="#inicio">
-          &lt;SeuNome /&gt;
+          Sophia Rezende
         </a>
 
         <!-- Botão hamburguer — aparece só no mobile -->
@@ -41,11 +45,19 @@
         <!-- Links — colapsam no mobile -->
         <div class="collapse navbar-collapse" id="menu">
           <ul class="navbar-nav ms-auto gap-1">
-            <li class="nav-item"><a class="nav-link active text-primary" href="#inicio">Início</a></li>
-            <li class="nav-item"><a class="nav-link text-secondary" href="#sobre">Sobre</a></li>
-            <li class="nav-item"><a class="nav-link text-secondary" href="#projetos">Projetos</a></li>
-            <li class="nav-item"><a class="nav-link text-secondary" href="#skills">Skills</a></li>
-            <li class="nav-item"><a class="nav-link text-secondary" href="#contato">Contato</a></li>
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            <li class="nav-item d-flex align-items-center gap-1 ms-lg-2">
+              <button type="button" id="btn-tema-light" class="btn-tema" title="Modo claro" aria-label="Modo claro">
+                <i class="bi bi-sun-fill"></i>
+              </button>
+              <button type="button" id="btn-tema-dark" class="btn-tema" title="Modo escuro" aria-label="Modo escuro">
+                <i class="bi bi-moon-stars-fill"></i>
+              </button>
+            </li>
           </ul>
         </div>
 
@@ -96,7 +108,7 @@
                 <i class="bi bi-linkedin fs-5"></i>
               </a>
               <a
-                href="https://www.instagram.com/sophiarezende?jplx=MTRiamsybzcyNjNmaQ%3D%3D&utm_source=qr"
+                href="https://www.instagram.com/sophiarezende"
                 target="_blank"
                 class="btn btn-outline-secondary rounded-circle p-2 lh-1"
                 title="Instagram"
@@ -104,7 +116,7 @@
                 <i class="bi bi-instagram fs-5"></i>
               </a>
               <a
-                href="sophiarps.pessoall@gmail.com"
+                href="mailto:sophiarps.pessoal@gmail.com"
                 class="btn btn-outline-secondary rounded-circle p-2 lh-1"
                 title="E-mail"
               >
@@ -131,7 +143,7 @@
             Use uma imagem quadrada para ficar redonda corretamente
           -->
             <img
-              src="assets/img/IMG_9709.JPG"
+              src="assets/img/photo_perfil.JPG"
               alt="Foto de perfil"
               class="foto-perfil mx-auto"
             />
@@ -155,7 +167,7 @@
           <!-- Foto -->
           <div class="col-12 col-md-5">
             <img
-              src="assets/img/D1DAE8F0-DA72-4E45-AE3A-8FA40DC4133E.PNG"
+              src="assets/img/photo_sobre.jpg"
               alt="Sobre mim"
               class="img-fluid rounded-4 w-100"
             />
@@ -164,7 +176,7 @@
           <!-- Card de texto + stats -->
           <div class="col-12 col-md-7">
             <div class="card border-0 rounded-4 p-4" style="background-color: var(--superficie-alta);">
-              <h3 class="fw-bold text-white mb-3">Desenvolvedor & Estudante</h3>
+              <h3 class="fw-bold text-white mb-3">Desenvolvedora & Estudante</h3>
 
               <p class="text-secondary lh-lg">
                 Olá! Sou estudante de Análise e Desenvolvimento de Sistemas no UniCEUB e busco estágio na área de tecnologia. Depois de viver mais de 5 anos em Buenos Aires e atuar com atendimento ao cliente em português, inglês e espanhol, trago uma comunicação clara e visão de negócio para cada projeto que desenvolvo. Hoje, uno raciocínio lógico e criatividade para construir soluções práticas que facilitam o dia a dia das empresas.
@@ -173,7 +185,7 @@
                 Atualmente focada em SQL, Python, C#/.NET e desenvolvimento web (HTML, CSS e Bootstrap) — construindo projetos reais que conectam análise de dados, automação e interfaces funcionais.
               </p>
 
-  
+
               <div class="row g-3 mt-2">
                 <div class="col-4">
                   <div
@@ -189,7 +201,7 @@
                     class="card text-center border rounded-3 p-3"
                     style="background-color: var(--fundo); border-color: var(--borda) !important;"
                   >
-                    <div class="fs-2 fw-bold text-primary">3</div>
+                    <div class="fs-2 fw-bold text-primary">10</div>
                     <small class="text-secondary">Tecnologias</small>
                   </div>
                 </div>
@@ -215,89 +227,190 @@
     <!-- ══════════════════════════════════════════════════════
        PROJETOS
   ══════════════════════════════════════════════════════ -->
-    <section class="py-5" style="background-color: var(--fundo);" id="projetos">
+    <section class="py-5" style="background-color: var(--fundo)" id="projetos">
       <div class="container py-4">
         <h2 class="titulo-secao fw-bold text-white">Projetos</h2>
 
         <div class="row g-4">
+
+          <!--Inicio do Card — Churn (pessoal)-->
           <div class="col-12 col-sm-6 col-lg-4">
             <div
               class="card h-100 border-0 rounded-4 overflow-hidden"
-              style= "background-color: var(--superficie-alta)"
-              >
-               <div class="card-topo">
-                <i class="bi bi-film"></i>
-               </div>  
-                         
-            </div>         
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="card-topo">
+                <i class="bi bi-bar-chart-fill"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 • Projeto pessoal</small>
+                <h5 class="card-title text-white mb-0">Churn, Retenção e Segmentação RFM — Olist</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Análise de retenção do e-commerce Olist: 97% dos clientes compraram só uma vez. Segmentei 93 mil clientes em 6 personas com RFM em SQL e montei um dashboard no Power BI para ações de reativação.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">PostgreSQL</span>
+                  <span class="badge text-bg-primary">SQL</span>
+                  <span class="badge text-bg-primary">Power BI</span>
+                  <span class="badge text-bg-primary">RFM</span>
+                </div>
+                <a href="https://github.com/sophia-rezende/olist_churn_analytics" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
           </div>
+          <!--Fim do Card-->
+
+          <!--Inicio do Card — RPA (pessoal)-->
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div
+              class="card h-100 border-0 rounded-4 overflow-hidden"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="card-topo">
+                <i class="bi bi-gear-fill"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 • Projeto pessoal</small>
+                <h5 class="card-title text-white mb-0">Automação de Relatório de Vendas</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Automação em Python que baixa a base de vendas do Google Drive, calcula faturamento e quantidade vendida e envia o resumo por e-mail. Reduziu uma tarefa de 15–20 minutos para cerca de 30 segundos.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">Python</span>
+                  <span class="badge text-bg-primary">Pandas</span>
+                  <span class="badge text-bg-primary">PyAutoGUI</span>
+                  <span class="badge text-bg-primary">RPA</span>
+                </div>
+                <a href="https://github.com/sophia-rezende/automacao_relatorio_vendas" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <!--Fim do Card-->
+
+          <!--Inicio do Card — Filme (sala)-->
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div
+              class="card h-100 border-0 rounded-4 overflow-hidden"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="card-topo">
+                <i class="bi bi-film"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 • Atividade de sala</small>
+                <h5 class="card-title text-white mb-0">O Mundo de Harry Potter</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Página sobre a saga completa: os 7 livros, os 8 filmes, a nova série da HBO e a história de J.K. Rowling. Menu com rolagem suave e paleta inspirada nas casas de Hogwarts.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML5</span>
+                  <span class="badge text-bg-primary">CSS</span>
+                </div>
+                <a href="https://github.com/sophia-rezende/dev-web-2026/tree/main/Sophia%20Rezende/Atividades/atividade-filme" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <!--Fim do Card-->
+
+          <!--Inicio do Card — Série (sala)-->
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div
+              class="card h-100 border-0 rounded-4 overflow-hidden"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="card-topo">
+                <i class="bi bi-tv"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 • Atividade de sala</small>
+                <h5 class="card-title text-white mb-0">Página de Game of Thrones</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Página sobre a série da HBO com carrossel de destaques, sinopse, ficha técnica e cards do elenco principal. Feita com Bootstrap e uma paleta baseada nas cores da série.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML5</span>
+                  <span class="badge text-bg-primary">Bootstrap</span>
+                </div>
+                <a href="https://github.com/sophia-rezende/dev-web-2026/tree/main/Sophia%20Rezende/Atividades/atividade-serie" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill mt-2">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <!--Fim do Card-->
+
+          <!--Inicio do Card — Design System (sala)-->
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div
+              class="card h-100 border-0 rounded-4 overflow-hidden"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="card-topo">
+                <i class="bi bi-palette-fill"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 • Atividade de sala</small>
+                <h5 class="card-title text-white mb-0">Design System no Figma</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Design system com paletas de cores e tipografia em modo light e dark, transformadas em variáveis e componentes (botões, appbar) e aplicadas em telas como perfil, menu e histórico.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">Figma</span>
+                  <span class="badge text-bg-primary">Design System</span>
+                  <span class="badge text-bg-primary">UI/UX</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2 mt-2">
+                  <a href="https://www.figma.com/design/YmOsu8WDrd4oBsokikTv9G/MeuDesign?node-id=0-1&p=f&t=DNYZ6uEWVbjQ6BF1-0" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill">
+                    <i class="bi bi-box-arrow-up-right me-1"></i>Ver no Figma
+                  </a>
+                  <a href="https://github.com/sophia-rezende/dev-web-2026/tree/main/Sophia%20Rezende/Atividades/Design_System" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill">
+                    <i class="bi bi-github me-1"></i>GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--Fim do Card-->
+
         </div>
       </div>
     </section>
-   
 
     <!-- ══════════════════════════════════════════════════════
        SKILLS
   ══════════════════════════════════════════════════════ -->
-    <section class="py-5" style="background-color: var(--superficie);" id="skills">
+    <section
+      class="py-5"
+      style="background-color: var(--superficie)"
+      id="skills"
+    >
       <div class="container py-4">
+        <h2 class="titulo-secao fw-bold text-white fs-3">
+          Tecnologias & Skills
+        </h2>
 
-        <h2 class="titulo-secao fw-bold text-white fs-3">Tecnologias & Skills</h2>
-
-        <div class="row g-3">
-
+        <div class="row g-3 justify-content-center">
           <div class="col-6 col-md-4 col-lg-2">
             <div
               class="card text-center border-0 rounded-3 p-3"
-              style="background-color: var(--superficie-alta);"
+              style="background-color: var(--superficie-alta)"
             >
               <div class="fs-2 mb-2">🌐</div>
               <div class="fw-semibold text-white small">HTML5</div>
-              <div class="text-secondary" style="font-size: 0.75rem;">Semântico</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Semântico
+              </div>
               <!-- Progress Bar nativo do Bootstrap -->
-              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
-                <div class="progress-bar bg-primary" style="width: 85%"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-2">
-            <div
-              class="card text-center border-0 rounded-3 p-3"
-              style="background-color: var(--superficie-alta);"
-            >
-              <div class="fs-2 mb-2">🎨</div>
-              <div class="fw-semibold text-white small">CSS3</div>
-              <div class="text-secondary" style="font-size: 0.75rem;">Flexbox & Grid</div>
-              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
-                <div class="progress-bar bg-primary" style="width: 80%"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-2">
-            <div
-              class="card text-center border-0 rounded-3 p-3"
-              style="background-color: var(--superficie-alta);"
-            >
-              <div class="fs-2 mb-2">📐</div>
-              <div class="fw-semibold text-white small">Bootstrap</div>
-              <div class="text-secondary" style="font-size: 0.75rem;">Grid & Componentes</div>
-              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
-                <div class="progress-bar bg-primary" style="width: 75%"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-2">
-            <div
-              class="card text-center border-0 rounded-3 p-3"
-              style="background-color: var(--superficie-alta);"
-            >
-              <div class="fs-2 mb-2">⚡</div>
-              <div class="fw-semibold text-white small">JavaScript</div>
-              <div class="text-secondary" style="font-size: 0.75rem;">DOM & Eventos</div>
-              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
                 <div class="progress-bar bg-primary" style="width: 65%"></div>
               </div>
             </div>
@@ -306,13 +419,18 @@
           <div class="col-6 col-md-4 col-lg-2">
             <div
               class="card text-center border-0 rounded-3 p-3"
-              style="background-color: var(--superficie-alta);"
+              style="background-color: var(--superficie-alta)"
             >
-              <div class="fs-2 mb-2">🔷</div>
-              <div class="fw-semibold text-white small">Figma</div>
-              <div class="text-secondary" style="font-size: 0.75rem;">Prototipagem</div>
-              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
-                <div class="progress-bar bg-primary" style="width: 70%"></div>
+              <div class="fs-2 mb-2">🎨</div>
+              <div class="fw-semibold text-white small">CSS3</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Flexbox & Grid
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 45%"></div>
               </div>
             </div>
           </div>
@@ -320,21 +438,158 @@
           <div class="col-6 col-md-4 col-lg-2">
             <div
               class="card text-center border-0 rounded-3 p-3"
-              style="background-color: var(--superficie-alta);"
+              style="background-color: var(--superficie-alta)"
             >
-              <div class="fs-2 mb-2">🐙</div>
-              <div class="fw-semibold text-white small">Git & GitHub</div>
-              <div class="text-secondary" style="font-size: 0.75rem;">Controle de Versão</div>
-              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
-                <div class="progress-bar bg-primary" style="width: 72%"></div>
+              <div class="fs-2 mb-2">📐</div>
+              <div class="fw-semibold text-white small">Bootstrap</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Grid & Componentes
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 30%"></div>
               </div>
             </div>
           </div>
 
+          <div class="col-6 col-md-4 col-lg-2">
+            <div
+              class="card text-center border-0 rounded-3 p-3"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="fs-2 mb-2">⚡</div>
+              <div class="fw-semibold text-white small">JavaScript</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                DOM & Eventos
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 15%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div
+              class="card text-center border-0 rounded-3 p-3"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="fs-2 mb-2">🔷</div>
+              <div class="fw-semibold text-white small">Figma</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Prototipagem
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div
+              class="card text-center border-0 rounded-3 p-3"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="fs-2 mb-2">🐙</div>
+              <div class="fw-semibold text-white small">Git & GitHub</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Controle de Versão
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 60%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Skills novas (ajuste o width para a sua porcentagem real) ── -->
+          <div class="col-6 col-md-4 col-lg-2">
+            <div
+              class="card text-center border-0 rounded-3 p-3"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="fs-2 mb-2">🐍</div>
+              <div class="fw-semibold text-white small">Python</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Automação & Dados
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 65%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div
+              class="card text-center border-0 rounded-3 p-3"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="fs-2 mb-2">🗄️</div>
+              <div class="fw-semibold text-white small">SQL</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Consultas & PostgreSQL
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div
+              class="card text-center border-0 rounded-3 p-3"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="fs-2 mb-2">📊</div>
+              <div class="fw-semibold text-white small">Power BI</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Dashboards
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div
+              class="card text-center border-0 rounded-3 p-3"
+              style="background-color: var(--superficie-alta)"
+            >
+              <div class="fs-2 mb-2">🟣</div>
+              <div class="fw-semibold text-white small">C# / .NET</div>
+              <div class="text-secondary" style="font-size: 0.75rem">
+                Back-end
+              </div>
+              <div
+                class="progress mt-2"
+                style="height: 5px; background-color: var(--borda)"
+              >
+                <div class="progress-bar bg-primary" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-
 
     <!-- ══════════════════════════════════════════════════════
        FORMULÁRIO DE CONTATO
@@ -365,7 +620,7 @@
 
                 <div class="col-12 col-md-6">
                   <label for="campo-email" class="form-label text-secondary fw-semibold">E-mail *</label>
-                  <input type="email" class="form-control" id="campo-email" placeholder="seuemail@exemplo.com"/>
+                  <input type="email" class="form-control" id="campo-email" placeholder="voce@exemplo.com"/>
                   <div class="text-danger small d-none mt-1" id="erro-email">
                     <i class="bi bi-x-circle"></i> Informe um e-mail válido.
                   </div>
@@ -421,8 +676,8 @@
         <div class="row align-items-center justify-content-between g-4 text-center text-md-start">
 
           <div class="col-12 col-md-auto">
-            <span class="fs-5 fw-bold text-primary">&lt;SeuNome /&gt;</span>
-            <p class="text-secondary small mt-1 mb-0">Desenvolvedor Front-End</p>
+            <span class="fs-5 fw-bold text-primary">Sophia Rezende</span>
+            <p class="text-secondary small mt-1 mb-0">Analista de Dados & Desenvolvedora em formação</p>
           </div>
 
           <div class="col-12 col-md-auto">
@@ -438,21 +693,21 @@
           <div class="col-12 col-md-auto">
             <div class="d-flex justify-content-center gap-3">
               <a
-                href="https://github.com/seunome"
+                href="https://github.com/sophia-rezende"
                 target="_blank"
                 class="btn btn-outline-secondary rounded-circle p-2 lh-1"
               >
                 <i class="bi bi-github fs-5"></i>
               </a>
               <a
-                href="https://linkedin.com/in/seunome"
+                href="https://www.linkedin.com/in/sophia-rezende-304a073a2/"
                 target="_blank"
                 class="btn btn-outline-secondary rounded-circle p-2 lh-1"
               >
                 <i class="bi bi-linkedin fs-5"></i>
               </a>
               <a
-                href="https://instagram.com/seunome"
+                href="https://www.instagram.com/sophiarezende"
                 target="_blank"
                 class="btn btn-outline-secondary rounded-circle p-2 lh-1"
               >
@@ -465,7 +720,7 @@
 
         <hr style="border-color: var(--borda);">
         <p class="text-center text-secondary small mb-0">
-          © 2026 Seu Nome. Feito com <i class="bi bi-heart-fill text-danger mx-1"></i> usando HTML, CSS & Bootstrap.
+          © 2026 Sophia Rezende. Feito com <i class="bi bi-heart-fill text-danger mx-1"></i> usando HTML, CSS & Bootstrap.
         </p>
       </div>
     </footer>

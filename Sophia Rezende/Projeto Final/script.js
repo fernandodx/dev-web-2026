@@ -1,6 +1,6 @@
 /* ── CONFIGURAÇÃO ── edite só estas duas linhas ── */
-const WHATSAPP = "5511999999999";
-const EMAIL    = "seuemail@email.com";
+const WHATSAPP = "5561998414198";
+const EMAIL    = "sophiarps.pessoal@gmail.com";
 
 
 /* ── VALIDAÇÃO ── */
@@ -83,6 +83,20 @@ document.getElementById('btn-email').addEventListener('click', function() {
   var corpo = 'Olá!\n\nMeu nome é ' + nome + ' (' + email + ').\n\n' + mensagem;
   window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo);
 });
+
+
+/* ── MODO CLARO / ESCURO ── */
+function aplicarTema(tema) {
+  document.documentElement.setAttribute('data-theme', tema);
+  try { localStorage.setItem('tema', tema); } catch (e) {}
+  document.getElementById('btn-tema-light').classList.toggle('ativo', tema === 'light');
+  document.getElementById('btn-tema-dark').classList.toggle('ativo', tema === 'dark');
+}
+
+document.getElementById('btn-tema-light').addEventListener('click', function() { aplicarTema('light'); });
+document.getElementById('btn-tema-dark').addEventListener('click', function() { aplicarTema('dark'); });
+
+aplicarTema(document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
 
 
 /* ── FECHAR MENU MOBILE AO CLICAR NUM LINK ── */

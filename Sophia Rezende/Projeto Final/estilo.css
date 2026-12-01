@@ -3,18 +3,30 @@
    Só o que o Bootstrap não consegue fazer sozinho.
    ══════════════════════════════════════════════════════════════════ */
 
-/* ─── VARIÁVEIS DE COR (tema dark customizado) ──────────────────── */
+/* ─── VARIÁVEIS DE COR ──────────────────────────────────────────── */
 :root {
-  --cor-primaria:   #6c63ff;
-  --cor-secundaria: #ff6584;
+  --cor-primaria:   #F6A6B2;   /* Rosa goiaba */
+  --cor-secundaria: #2F8F6B;   /* Verde esmeralda */
+  --cor-menta:      #5FBF92;   /* Verde menta */
+  --cor-dourado:    #E3C58B;   /* Dourado champanhe */
+  --cor-lilas:      #B3A1E0;   /* Lilás suave */
+  --cor-erro:       #C2415D;   /* Rosa-queimado */
 
-  --fundo:           #0f0f1a;
-  --superficie:      #1a1a2e;
-  --superficie-alta: #22223a;
-  --borda:           #2e2e4e;
+  --fundo:           #14281F;  /* Verde escuro (página) — mais claro que antes */
+  --superficie:      #11221B;  /* Seções alternadas (Sobre, Skills, rodapé) */
+  --superficie-alta: #1D3A2E;  /* Cards */
+  --borda:           #31574A;  /* Bordas e trilho das barras */
 
-  --texto:       #e8e8f0;
-  --texto-suave: #9090b8;
+  --texto:       #F3EDE4;      /* Creme */
+  --texto-suave: #A9BDB1;      /* Verde sálvia */
+
+  /* ── Sobrescreve as cores do Bootstrap ── */
+  --bs-primary:        #F6A6B2;
+  --bs-primary-rgb:    246, 166, 178;
+  --bs-secondary:      #A9BDB1;
+  --bs-secondary-rgb:  169, 189, 177;
+  --bs-danger:         #C2415D;
+  --bs-danger-rgb:     194, 65, 93;
 }
 
 /* ─── BASE ──────────────────────────────────────────────────────── */
@@ -26,6 +38,54 @@ body {
 }
 
 a { text-decoration: none; color: inherit; }
+
+/* ─── BOTÕES E BADGES (cores do Bootstrap trocadas pela paleta) ─── */
+.text-bg-primary {
+  color: #11221B !important;
+}
+
+.btn-primary {
+  --bs-btn-color: #11221B;
+  --bs-btn-bg: #F6A6B2;
+  --bs-btn-border-color: #F6A6B2;
+  --bs-btn-hover-color: #11221B;
+  --bs-btn-hover-bg: #FAC6CE;
+  --bs-btn-hover-border-color: #FAC6CE;
+  --bs-btn-active-color: #11221B;
+  --bs-btn-active-bg: #FAC6CE;
+  --bs-btn-active-border-color: #FAC6CE;
+  --bs-btn-focus-shadow-rgb: 246, 166, 178;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #F6A6B2;
+  --bs-btn-border-color: #F6A6B2;
+  --bs-btn-hover-color: #11221B;
+  --bs-btn-hover-bg: #F6A6B2;
+  --bs-btn-hover-border-color: #F6A6B2;
+  --bs-btn-active-color: #11221B;
+  --bs-btn-active-bg: #F6A6B2;
+  --bs-btn-active-border-color: #F6A6B2;
+  --bs-btn-focus-shadow-rgb: 246, 166, 178;
+}
+
+/* Botões redondos das redes sociais */
+.btn-outline-secondary {
+  --bs-btn-color: #A9BDB1;
+  --bs-btn-border-color: #4A6E5E;
+  --bs-btn-hover-color: #11221B;
+  --bs-btn-hover-bg: #A9BDB1;
+  --bs-btn-hover-border-color: #A9BDB1;
+  --bs-btn-active-color: #11221B;
+  --bs-btn-active-bg: #A9BDB1;
+  --bs-btn-active-border-color: #A9BDB1;
+  --bs-btn-focus-shadow-rgb: 169, 189, 177;
+}
+
+/* Badges de tecnologia dos projetos em dourado (o rosa fica para os botões) */
+#projetos .badge.text-bg-primary {
+  background-color: var(--cor-dourado) !important;
+}
 
 /* ─── CLASSES DE FUNDO (substitui style="background-color:...") ─── */
 .bg-fundo      { background-color: var(--fundo) !important; }
@@ -56,9 +116,14 @@ a { text-decoration: none; color: inherit; }
 
 /* ─── NAVBAR ────────────────────────────────────────────────────── */
 .navbar-portfolio {
-  background-color: rgba(15, 15, 26, 0.95) !important;
+  background-color: rgba(20, 40, 31, 0.95) !important;
   border-bottom: 1px solid var(--borda);
 }
+
+/* Links do menu: o da seção atual fica rosa (Bootstrap ScrollSpy) */
+.navbar-portfolio .nav-link        { color: var(--texto-suave); }
+.navbar-portfolio .nav-link:hover  { color: var(--texto); }
+.navbar-portfolio .nav-link.active { color: var(--cor-primaria); }
 
 /* ─── HERO ──────────────────────────────────────────────────────── */
 .hero {
@@ -103,21 +168,177 @@ a { text-decoration: none; color: inherit; }
   content: '';
   position: absolute;
   left: 0; bottom: 0;
-  width: 48px; height: 4px;
-  background-color: var(--cor-primaria);
+  width: 56px; height: 4px;
+  background: linear-gradient(90deg, var(--cor-primaria), var(--cor-lilas));
   border-radius: 99px;
 }
 
 /* ─── TOPO DO CARD DE PROJETO ───────────────────────────────────── */
 .card-topo {
   height: 160px;
-  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  background: linear-gradient(135deg, #2F8F6B, #E58C9C);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 3rem;
-  color: rgba(255,255,255,0.65);
+  color: rgba(255, 255, 255, 0.9);
 }
 
-/* ─── CAMPO INVÁLIDO ────────────────────────────────────────────── */
-.campo-invalido { border-color: var(--cor-secundaria) !important; }
+/* Cada card de projeto ganha um gradiente diferente (sempre com verde ou rosa) */
+#projetos .row > div:nth-child(1) .card-topo { background: linear-gradient(135deg, #2F8F6B, #E58C9C); }
+#projetos .row > div:nth-child(2) .card-topo { background: linear-gradient(135deg, #E58C9C, #8F7BD1); }
+#projetos .row > div:nth-child(3) .card-topo { background: linear-gradient(135deg, #2F8F6B, #C9A25C); }
+#projetos .row > div:nth-child(4) .card-topo { background: linear-gradient(135deg, #3A8F8A, #8F7BD1); }
+#projetos .row > div:nth-child(5) .card-topo { background: linear-gradient(135deg, #C9A25C, #E58C9C); }
+#projetos .row > div:nth-child(6) .card-topo { background: linear-gradient(135deg, #2F8F6B, #8F7BD1); }
+
+/* ─── BARRAS DE SKILL (alternam entre rosa, menta, dourado e lilás) ─ */
+#skills .row > div:nth-child(4n+1) .progress-bar { background-color: var(--cor-primaria) !important; }
+#skills .row > div:nth-child(4n+2) .progress-bar { background-color: var(--cor-menta) !important; }
+#skills .row > div:nth-child(4n+3) .progress-bar { background-color: var(--cor-dourado) !important; }
+#skills .row > div:nth-child(4n)   .progress-bar { background-color: var(--cor-lilas) !important; }
+
+/* ─── FORMULÁRIO (campos escuros combinando com o tema) ─────────── */
+.form-control {
+  background-color: var(--superficie);
+  border-color: var(--borda);
+  color: var(--texto);
+}
+
+.form-control::placeholder { color: #6F8A7C; }
+
+.form-control:focus {
+  background-color: var(--superficie);
+  color: var(--texto);
+  border-color: var(--cor-primaria);
+  box-shadow: 0 0 0 0.25rem rgba(246, 166, 178, 0.25);
+}
+
+/* Campo inválido */
+.campo-invalido { border-color: var(--cor-erro) !important; }
+
+/* Mensagens de erro: texto branco sobre rosa-queimado */
+#contato .text-danger {
+  color: #fff !important;
+  background-color: var(--cor-erro);
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 6px;
+}
+
+/* Alerta geral de erro */
+.alert-danger {
+  --bs-alert-color: #fff;
+  --bs-alert-bg: var(--cor-erro);
+  --bs-alert-border-color: var(--cor-erro);
+}
+
+/* Coração do rodapé */
+footer .text-danger { color: var(--cor-primaria) !important; }
+
+/* ─── BOTÕES SOL / LUA ──────────────────────────────────────────── */
+.btn-tema {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--texto-suave);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color .2s, border-color .2s;
+}
+.btn-tema:hover { color: var(--texto); }
+.btn-tema.ativo {
+  color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   MODO CLARO — só troca cores (o escuro continua sendo o padrão)
+   ══════════════════════════════════════════════════════════════════ */
+html[data-theme="light"] {
+  --cor-primaria:   #C84B6E;
+  --cor-secundaria: #1F7A59;
+  --cor-menta:      #2F9E6E;
+  --cor-dourado:    #E3C58B;
+  --cor-lilas:      #8F7BD1;
+  --cor-erro:       #C2415D;
+
+  --fundo:           #FBF6EE;
+  --superficie:      #F2EADD;
+  --superficie-alta: #FFFFFF;
+  --borda:           #DCCFBB;
+
+  --texto:       #1F2D26;
+  --texto-suave: #4F6358;
+
+  --bs-primary:        #C84B6E;
+  --bs-primary-rgb:    200, 75, 110;
+  --bs-secondary:      #4F6358;
+  --bs-secondary-rgb:  79, 99, 88;
+  color-scheme: light;
+}
+
+/* Textos que usavam branco fixo */
+html[data-theme="light"] .text-white { color: var(--texto) !important; }
+
+/* Navbar */
+html[data-theme="light"] .navbar-portfolio {
+  background-color: rgba(251, 246, 238, 0.95) !important;
+}
+
+/* Botões e badges */
+html[data-theme="light"] .text-bg-primary { color: #fff !important; }
+html[data-theme="light"] #projetos .badge.text-bg-primary { color: #3A2E10 !important; }
+
+html[data-theme="light"] .btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #C84B6E;
+  --bs-btn-border-color: #C84B6E;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #A93A59;
+  --bs-btn-hover-border-color: #A93A59;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #A93A59;
+  --bs-btn-active-border-color: #A93A59;
+  --bs-btn-focus-shadow-rgb: 200, 75, 110;
+}
+
+html[data-theme="light"] .btn-outline-primary {
+  --bs-btn-color: #C84B6E;
+  --bs-btn-border-color: #C84B6E;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #C84B6E;
+  --bs-btn-hover-border-color: #C84B6E;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #C84B6E;
+  --bs-btn-active-border-color: #C84B6E;
+  --bs-btn-focus-shadow-rgb: 200, 75, 110;
+}
+
+html[data-theme="light"] .btn-outline-secondary {
+  --bs-btn-color: #4F6358;
+  --bs-btn-border-color: #B9AD98;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #4F6358;
+  --bs-btn-hover-border-color: #4F6358;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #4F6358;
+  --bs-btn-active-border-color: #4F6358;
+  --bs-btn-focus-shadow-rgb: 79, 99, 88;
+}
+
+/* Formulário */
+html[data-theme="light"] .form-control::placeholder { color: #8A9A8F; }
+html[data-theme="light"] .form-control:focus { box-shadow: 0 0 0 0.25rem rgba(200, 75, 110, 0.2); }
+
+/* Sombra leve nos cards (ajuda a separar do fundo claro) */
+html[data-theme="light"] .card-dark,
+html[data-theme="light"] #projetos .card,
+html[data-theme="light"] #skills .card,
+html[data-theme="light"] #sobre .card {
+  box-shadow: 0 2px 10px rgba(31, 45, 38, 0.08);
+}
