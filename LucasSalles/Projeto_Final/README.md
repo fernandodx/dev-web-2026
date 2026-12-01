@@ -4,7 +4,7 @@ Projeto Final da disciplina de **Desenvolvimento de Interfaces** (UniCEUB). Trat
 
 ## Link do Site Publicado (GitHub Pages)
 
-- **GitHub Pages:** https://lucassalles-debug.github.io/dev-web-2026/LucasSalles/Projeto%20Final/
+- **GitHub Pages:** [https://lucassalles-debug.github.io/dev-web-2026/LucasSalles/Projeto%20Final/](https://lucassalles-debug.github.io/Projeto-final-pages/)
 
 ## Funcionalidades Implementadas
 
