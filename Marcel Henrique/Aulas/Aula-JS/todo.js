@@ -4,7 +4,10 @@ const lista = document.querySelector("#lista-tarefas");
 
 let tarefas = [];
 
-function adicionar() 
+function adicionar() {
+    const texto = input.value;
+    if (!texto) return;
+}
    {
     const texto = input.value;
     const tarefaObj = { id: Date.now(), texto, concluido: false };
