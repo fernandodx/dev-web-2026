@@ -1,5 +1,9 @@
 💻 Portfólio Pessoal — Ana Luíza Nunes Krohn
 
+https://anakrohn.github.io/ProjetoFinal/
+
+
+
 Página de portfólio pessoal desenvolvida para apresentar minha trajetória acadêmica em Análise e Desenvolvimento de Sistemas, experiência na área de Segurança da Informação e projetos de desenvolvimento web.
 
 🚀 Tecnologias Utilizadas
@@ -26,7 +30,7 @@ Seção Sobre Mim: Card centralizado apresentando a formação e atuação em Se
 
 Vitrine de Projetos: Cards responsivos exibindo projetos acadêmicos e práticos com ano, descrição e tags das tecnologias utilizadas.
 
-Tecnologias & Skills: Grade de habilidades técnicas com barras de progresso representando o nível de domínio em HTML5, CSS3, Bootstrap, JavaScript, Figma e Git/GitHub.
+Tecnologias \& Skills: Grade de habilidades técnicas com barras de progresso representando o nível de domínio em HTML5, CSS3, Bootstrap, JavaScript, Figma e Git/GitHub.
 
 Formulário de Contato Interativo: Campos validados com alertas visuais de erro e opções de envio direto via WhatsApp ou E-mail.
 
@@ -36,7 +40,8 @@ Formulário de Contato Interativo: Campos validados com alertas visuais de erro 
 ├── estilo.css      # Variáveis de tema, sobrescritas e estilos customizados
 ├── script.js       # Lógica de validação e envio do formulário de contato
 └── assets/
-    └── img/        # Imagens utilizadas no portfólio
+└── img/        # Imagens utilizadas no portfólio
+
 
 
 📬 Contato
@@ -44,3 +49,4 @@ Formulário de Contato Interativo: Campos validados com alertas visuais de erro 
 GitHub: github.com/anakrohn
 
 Instagram: @anakrhn
+
