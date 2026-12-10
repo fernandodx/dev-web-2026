@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio pessoal de Igor Pereira de Jesus, estudante e desenvolvedor front-end." />
+  <title>Igor Pereira de Jesus | Portfólio</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-portfolio fixed-top" aria-label="Navegação principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Igor<span>.</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <i class="bi bi-list text-white fs-3"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-lg-7 order-2 order-lg-1">
+            <span class="badge rounded-pill badge-destaque mb-3">Olá, seja bem-vindo!</span>
+            <h1 class="hero-nome text-white">Eu sou<br><span>Igor Pereira de Jesus</span></h1>
+            <p class="lead text-secondary mt-3 mb-0">Estudante de tecnologia e desenvolvedor front-end em formação, apaixonado por transformar ideias em interfaces claras, bonitas e funcionais.</p>
+            <div class="d-flex gap-3 mt-4">
+              <a href="https://github.com/igorpereiradj" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub"><i class="bi bi-github"></i></a>
+              <a href="mailto:iguformas@gmail.com" class="social-link" title="E-mail"><i class="bi bi-envelope-fill"></i></a>
+            </div>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#projetos" class="btn btn-primary rounded-pill px-4 py-2 fw-bold"><i class="bi bi-grid-1x2-fill me-2"></i>Ver projetos</a>
+              <a href="#contato" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold"><i class="bi bi-chat-dots-fill me-2"></i>Falar comigo</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5 order-1 order-lg-2 text-center">
+            <div class="foto-moldura">
+              <img src="assets/img/user.jpg" alt="Foto de perfil de Igor Pereira de Jesus" class="foto-perfil" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sobre">
+      <div class="container">
+        <h2 class="titulo-secao">Sobre mim</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-md-5"><img src="assets/img/user2.jpg" alt="Igor Pereira de Jesus" class="img-fluid rounded-4 foto-sobre" /></div>
+          <div class="col-12 col-md-7">
+            <div class="card card-dark rounded-4 p-4 p-lg-5">
+              <h3 class="fw-bold text-white mb-3">Desenvolvedor e estudante</h3>
+              <p class="text-secondary lh-lg">Meu nome é Igor Pereira de Jesus. Sou estudante de tecnologia e venho construindo minha base em desenvolvimento web por meio de projetos práticos, estudos e experiências em sala de aula.</p>
+              <p class="text-secondary lh-lg mb-0">Gosto de aprender na prática e tenho interesse especial por front-end, organização visual e criação de experiências digitais responsivas.</p>
+              <div class="row g-3 mt-3">
+                <div class="col-4"><div class="card-stat text-center rounded-3 p-3"><strong>3</strong><small>Projetos</small></div></div>
+                <div class="col-4"><div class="card-stat text-center rounded-3 p-3"><strong>7</strong><small>Tecnologias</small></div></div>
+                <div class="col-4"><div class="card-stat text-center rounded-3 p-3"><strong>1</strong><small>Portfólio</small></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="container">
+        <h2 class="titulo-secao">Projetos</h2>
+        <p class="text-secondary mb-4 intro-secao">Alguns trabalhos desenvolvidos em sala de aula e projetos pessoais para praticar desenvolvimento web.</p>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-4"><article class="card projeto-card h-100"><div class="card-topo projeto-filme"><i class="bi bi-film"></i></div><div class="card-body"><small class="ano">PROJETO DE SALA</small><h3 class="h5 text-white mt-2">Página de filme</h3><p class="text-secondary small">Uma página temática para apresentar informações, elenco e identidade visual de um filme.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>Bootstrap</span></div><a href="https://github.com/igorpereiradj/dev-web-2026/blob/main/Igor%20Pereira/Atividades/Filme%20Favorito/index%20(2).html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary rounded-pill mt-3">Ver projeto <i class="bi bi-box-arrow-up-right ms-1"></i></a></div></article></div>
+          <div class="col-12 col-sm-6 col-lg-4"><article class="card projeto-card h-100"><div class="card-topo projeto-serie"><i class="bi bi-tv"></i></div><div class="card-body"><small class="ano">PROJETO DE SALA</small><h3 class="h5 text-white mt-2">Página de série</h3><p class="text-secondary small">Interface inspirada em plataformas de streaming, com destaque para uma série e seus detalhes.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>Layout</span></div><a href="https://github.com/igorpereiradj/dev-web-2026/blob/main/Igor%20Pereira/Atividades/atividade-serie/index%20(1).html" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary rounded-pill mt-3">Ver projeto <i class="bi bi-box-arrow-up-right ms-1"></i></a></div></article></div>
+          <div class="col-12 col-sm-6 col-lg-4"><article class="card projeto-card h-100"><div class="card-topo projeto-portfolio"><i class="bi bi-person-badge"></i></div><div class="card-body"><small class="ano">PROJETO PESSOAL</small><h3 class="h5 text-white mt-2">Meu portfólio</h3><p class="text-secondary small">Site responsivo para reunir minha apresentação, habilidades, projetos e formas de contato.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></div></article></div>
+          <div class="col-12 col-sm-6 col-lg-4">
+  <article class="card projeto-card h-100">
+    <div class="card-topo projeto-portfolio">
+      <i class="bi bi-palette"></i>
+    </div>
+
+    <div class="card-body">
+      <small class="ano">PROJETO PESSOAL</small>
+
+      <h3 class="h5 text-white mt-2">Design System</h3>
+
+      <p class="text-secondary small">
+        Sistema de design criado no Figma com cores, tipografia, componentes e padrões visuais.
+      </p>
+
+      <div class="tags">
+        <span>Figma</span>
+        <span>UI Design</span>
+        <span>Componentes</span>
+      </div>
+
+      <a
+        href="https://www.figma.com/design/G5DG6ek4IlJ06h7aJvDpSR/Sem-t%C3%ADtulo?node-id=10-144"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-sm btn-outline-primary rounded-pill mt-3"
+      >
+        Ver no Figma
+        <i class="bi bi-box-arrow-up-right ms-1"></i>
+      </a>
+    </div>
+  </article>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container"><h2 class="titulo-secao">Tecnologias & skills</h2><div class="row g-3">
+        <div class="col-6 col-md-4 col-lg-2"><div class="skill-card"><span>🌐</span><strong>HTML5</strong><small>Semântico</small><div class="progress"><div style="width:85%"></div></div></div></div>
+        <div class="col-6 col-md-4 col-lg-2"><div class="skill-card"><span>🎨</span><strong>CSS3</strong><small>Flexbox & Grid</small><div class="progress"><div style="width:80%"></div></div></div></div>
+        <div class="col-6 col-md-4 col-lg-2"><div class="skill-card"><span>📐</span><strong>Bootstrap</strong><small>Componentes</small><div class="progress"><div style="width:75%"></div></div></div></div>
+        <div class="col-6 col-md-4 col-lg-2"><div class="skill-card"><span>⚡</span><strong>JavaScript</strong><small>DOM & eventos</small><div class="progress"><div style="width:65%"></div></div></div></div>
+        <div class="col-6 col-md-4 col-lg-2"><div class="skill-card"><span>🔷</span><strong>Figma</strong><small>Prototipagem</small><div class="progress"><div style="width:70%"></div></div></div></div>
+        <div class="col-6 col-md-4 col-lg-2"><div class="skill-card"><span>🐙</span><strong>GitHub</strong><small>Versionamento</small><div class="progress"><div style="width:72%"></div></div></div></div>
+        <div class="col-6 col-md-4 col-lg-2"><div class="skill-card"><span>🗃️</span><strong>SQL</strong><small>Consultas & dados</small><div class="progress"><div style="width:70%"></div></div></div></div>
+      </div></div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container"><h2 class="titulo-secao">Vamos conversar?</h2><div id="alerta-erro" class="alert alert-danger d-none" role="alert"><i class="bi bi-exclamation-triangle-fill me-2"></i>Revise os campos destacados antes de enviar.</div><div id="alerta-sucesso" class="alert alert-success d-none" role="alert"><i class="bi bi-check-circle-fill me-2"></i>Mensagem validada! Escolha uma opção de envio.</div>
+        <div class="row justify-content-center"><div class="col-12 col-lg-8"><form id="form-contato" novalidate><div class="row g-3">
+          <div class="col-12 col-md-6"><label for="campo-nome" class="form-label">Nome *</label><input type="text" class="form-control" id="campo-nome" placeholder="Seu nome" /><div class="text-danger small d-none mt-1" id="erro-nome">Informe seu nome.</div></div>
+          <div class="col-12 col-md-6"><label for="campo-email" class="form-label">E-mail *</label><input type="email" class="form-control" id="campo-email" placeholder="seuemail@exemplo.com" /><div class="text-danger small d-none mt-1" id="erro-email">Informe um e-mail com @.</div></div>
+          <div class="col-12"><label for="campo-assunto" class="form-label">Assunto *</label><input type="text" class="form-control" id="campo-assunto" placeholder="Do que se trata?" /><div class="text-danger small d-none mt-1" id="erro-assunto">Informe o assunto.</div></div>
+          <div class="col-12"><label for="campo-mensagem" class="form-label">Mensagem *</label><textarea class="form-control" id="campo-mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea><div class="text-danger small d-none mt-1" id="erro-mensagem">Escreva pelo menos 10 caracteres.</div></div>
+          <div class="col-12 text-center"><button type="button" id="btn-whatsapp" class="btn btn-primary rounded-pill px-4 py-2 fw-bold me-2 mb-2"><i class="bi bi-whatsapp me-2"></i>Enviar pelo WhatsApp</button><button type="button" id="btn-email" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold mb-2"><i class="bi bi-envelope-fill me-2"></i>Enviar por e-mail</button></div>
+        </div></form></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"><div><strong>Igor<span>.</span></strong><p class="text-secondary small mb-0">Desenvolvedor front-end em formação</p></div><div class="d-flex gap-3"><a href="https://github.com/igorpereiradj" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub"><i class="bi bi-github"></i></a><a href="mailto:iguformas@gmail.com" class="social-link" title="E-mail"><i class="bi bi-envelope-fill"></i></a></div></div><hr /><p class="text-center text-secondary small mb-0">© 2026 Igor Pereira de Jesus. Feito com HTML, CSS, Bootstrap e JavaScript.</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+:root {
+  --cor-primaria: #e5092f;
+  --cor-primaria-escura: #a80725;
+  --cor-secundaria: #6865ff;
+  --fundo: #07090d;
+  --superficie: #10131a;
+  --superficie-alta: #171b24;
+  --borda: #303744;
+  --texto: #f4f5f7;
+  --texto-suave: #9da5b3;
+  --metal: #c7ccd5;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+
+.navbar-portfolio {
+  background: rgba(7, 9, 13, .96);
+  border-bottom: 1px solid var(--borda);
+  box-shadow: 0 5px 24px rgba(0, 0, 0, .25);
+}
+.navbar-brand, footer strong { color: var(--texto) !important; letter-spacing: .04em; }
+.navbar-brand span, footer strong span { color: var(--cor-primaria); }
+.nav-link { color: var(--texto-suave) !important; transition: color .2s ease; }
+.nav-link:hover, .nav-link.active { color: var(--cor-primaria) !important; }
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 0 70px;
+  background:
+    linear-gradient(115deg, rgba(229, 9, 47, .08), transparent 34%),
+    radial-gradient(circle at 85% 28%, rgba(104, 101, 255, .16), transparent 30%),
+    var(--fundo);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--cor-primaria), var(--cor-secundaria), transparent);
+}
+.badge-destaque {
+  color: #ffb8c4;
+  background: rgba(229, 9, 47, .13);
+  border: 1px solid rgba(229, 9, 47, .5);
+}
+.hero-nome { font-size: clamp(2.6rem, 6vw, 4.5rem); font-weight: 800; line-height: 1.08; }
+.hero-nome span { color: var(--cor-primaria); text-shadow: 0 0 24px rgba(229, 9, 47, .2); }
+.text-secondary { color: var(--texto-suave) !important; }
+
+.btn-primary { background: var(--cor-primaria); border-color: var(--cor-primaria); }
+.btn-primary:hover { background: var(--cor-primaria-escura); border-color: var(--cor-primaria-escura); }
+.btn-outline-primary { color: #ff8da0; border-color: var(--cor-primaria); }
+.btn-outline-primary:hover { color: white; background: var(--cor-primaria); border-color: var(--cor-primaria); }
+.social-link {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--metal);
+  border: 1px solid var(--borda);
+  border-radius: 50%;
+  transition: .2s ease;
+}
+.social-link:hover { color: white; border-color: var(--cor-primaria); background: rgba(229, 9, 47, .12); transform: translateY(-2px); }
+.foto-moldura {
+  display: inline-block;
+  padding: 9px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--cor-primaria), #2e3442 55%, var(--cor-secundaria));
+  box-shadow: 0 0 55px rgba(229, 9, 47, .17);
+}
+.foto-perfil { width: 280px; height: 280px; object-fit: cover; border-radius: 50%; border: 8px solid var(--fundo); }
+
+.section { padding: 90px 0; }
+.section-alt { background: var(--superficie); }
+.titulo-secao { display: inline-block; position: relative; color: white; font-size: 2rem; font-weight: 800; padding-bottom: 12px; margin-bottom: 2rem; }
+.titulo-secao::after { content: ''; position: absolute; bottom: 0; left: 0; width: 52px; height: 4px; border-radius: 99px; background: var(--cor-primaria); box-shadow: 0 0 12px rgba(229, 9, 47, .55); }
+.foto-sobre { max-height: 430px; width: 100%; object-fit: cover; border: 1px solid var(--borda); }
+.card-dark, .projeto-card, .skill-card { background: var(--superficie-alta); border: 1px solid var(--borda); }
+.card-stat { background: var(--fundo); border: 1px solid var(--borda); }
+.card-stat strong { display: block; font-size: 1.7rem; color: var(--cor-primaria); }
+.card-stat small { color: var(--texto-suave); }
+.intro-secao { max-width: 650px; }
+
+.projeto-card { overflow: hidden; border-radius: 16px; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.projeto-card:hover { transform: translateY(-6px); border-color: var(--cor-primaria); box-shadow: 0 14px 30px rgba(0, 0, 0, .25); }
+.card-topo { height: 145px; display: flex; align-items: center; justify-content: center; font-size: 3rem; color: rgba(255,255,255,.86); }
+.projeto-filme { background: linear-gradient(135deg, #360812, #a80725 60%, #e5092f); }
+.projeto-serie { background: linear-gradient(135deg, #11152e, #34317c 60%, #6865ff); }
+.projeto-portfolio { background: linear-gradient(135deg, #171b24, #343b48 60%, #737b88); }
+.ano { color: #ff8da0; font-size: .72rem; font-weight: 800; letter-spacing: .08em; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { color: #d7d9ff; background: rgba(104, 101, 255, .13); border: 1px solid rgba(104, 101, 255, .3); border-radius: 999px; padding: 3px 8px; font-size: .7rem; }
+
+.skill-card { border-radius: 12px; padding: 18px 10px; text-align: center; height: 100%; }
+.skill-card > span { display: block; font-size: 1.8rem; margin-bottom: 8px; }
+.skill-card strong, .skill-card small { display: block; }
+.skill-card small { color: var(--texto-suave); font-size: .72rem; margin-top: 3px; }
+.progress { height: 5px; margin-top: 13px; background: var(--borda); }
+.progress div { background: linear-gradient(90deg, var(--cor-primaria), var(--cor-secundaria)); border-radius: 99px; }
+
+.form-label { color: var(--texto-suave); font-weight: 600; }
+.form-control { background: var(--superficie); border: 1px solid var(--borda); color: white; padding: .8rem 1rem; }
+.form-control:focus { background: var(--superficie); color: white; border-color: var(--cor-primaria); box-shadow: 0 0 0 .2rem rgba(229, 9, 47, .18); }
+.form-control::placeholder { color: #66707e; }
+.campo-invalido { border-color: #ff526e !important; box-shadow: 0 0 0 .15rem rgba(255, 82, 110, .12); }
+footer { background: #050609; border-top: 1px solid var(--borda); }
+footer hr { border-color: var(--borda); margin: 24px 0 18px; }
+
+@media (min-width: 992px) { .foto-perfil { width: 340px; height: 340px; } }
+@media (max-width: 575px) { .foto-perfil { width: 230px; height: 230px; } .section { padding: 70px 0; } }
