@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfólio de Arthur Pereira Mota — Estudante de Análise e Desenvolvimento de Sistemas no CEUB e Ciências Contábeis na UnB." />
+  <title>Portfólio — Arthur Pereira Mota</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Nosso CSS customizado (sempre DEPOIS do Bootstrap) -->
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+
+<body>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg navbar-portfolio fixed-top">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold fs-5 text-primary" href="#inicio">
+        &lt;Arthur <span class="text-verde">Mota</span> /&gt;
+      </a>
+
+      <!-- Botão hamburguer — aparece só no mobile -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Menu">
+        <i class="bi bi-list text-white fs-4"></i>
+      </button>
+
+      <!-- Links — colapsam no mobile -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO — APRESENTAÇÃO
+  ══════════════════════════════════════════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- Coluna de texto -->
+        <div class="col-12 col-lg-7 order-2 order-lg-1">
+
+          <!-- Badge de saudação (componente Badge do Bootstrap) -->
+          <span class="badge rounded-pill text-bg-primary mb-3 fs-6 fw-normal px-3 py-2">
+            💫 Prazer,
+          </span>
+
+          <h1 class="hero-nome text-white mt-2">
+            Eu sou o<br>
+            <span class="text-primary">Arthur Pereira</span> <span class="text-verde">Mota</span>
+          </h1>
+
+          <p class="lead text-secondary mt-3">
+            Estudante de ADS no CEUB e Ciências Contábeis na Universidade de Brasília (UnB).
+            Apaixonado por jogos, filmes e com grande interesse em programação.
+          </p>
+
+          <!-- Redes sociais — botões circulares do Bootstrap -->
+          <div class="d-flex gap-3 mt-4">
+            <a href="https://github.com/arthurpmota" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline-secondary rounded-circle p-2 lh-1" title="GitHub" aria-label="GitHub">
+              <i class="bi bi-github fs-5"></i>
+            </a>
+            <a href="https://linkedin.com/in/seunome" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline-secondary rounded-circle p-2 lh-1" title="LinkedIn" aria-label="LinkedIn">
+              <i class="bi bi-linkedin fs-5"></i>
+            </a>
+            <a href="https://instagram.com/arthur_pmota" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline-secondary rounded-circle p-2 lh-1" title="Instagram" aria-label="Instagram">
+              <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="mailto:arthurpereiramt3@gmail.com" class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+              title="E-mail" aria-label="E-mail">
+              <i class="bi bi-envelope-fill fs-5"></i>
+            </a>
+          </div>
+
+          <!-- Botões de ação — btn-primary e btn-outline-verde -->
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#projetos" class="btn btn-primary rounded-pill px-4 py-2 fw-bold">
+              <i class="bi bi-grid-1x2-fill me-2"></i>Ver Projetos
+            </a>
+            <a href="#contato" class="btn btn-outline-verde rounded-pill px-4 py-2 fw-bold">
+              <i class="bi bi-chat-dots-fill me-2"></i>Mandar DM
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Coluna da foto -->
+        <div class="col-12 col-lg-5 order-1 order-lg-2 text-center">
+          <!--
+            Troque o src pela URL da sua foto (ex: src="foto.jpg")
+            Use uma imagem quadrada para ficar redonda corretamente
+          -->
+          <img src="assets/img/user.jpg" alt="Foto de perfil de Arthur Pereira Mota" class="foto-perfil mx-auto" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       SOBRE MIM
+  ══════════════════════════════════════════════════════ -->
+  <section class="py-5 bg-superficie" id="sobre">
+    <div class="container py-4">
+
+      <h2 class="titulo-secao fw-bold text-white fs-3">Sobre Mim</h2>
+
+      <div class="row g-4 align-items-start">
+
+        <!-- Foto -->
+        <div class="col-12 col-md-5">
+          <img src="assets/img/user2.jpg" alt="Sobre Arthur Pereira Mota" class="img-fluid rounded-4 w-100" />
+        </div>
+
+        <!-- Card de texto + stats -->
+        <div class="col-12 col-md-7">
+          <div class="card card-dark border-0 rounded-4 p-4">
+            <h3 class="fw-bold text-white mb-3">Desenvolvedor &amp; Estudante</h3>
+
+            <p class="text-secondary lh-lg">
+              Olá! Sou estudante de Análise e Desenvolvimento de Sistemas e Ciências Contábeis e apaixonado por
+              tecnologia e jogos.
+              Tenho experiência criando páginas web responsivas e experiências contábeis.
+            </p>
+            <p class="text-secondary lh-lg mt-2">
+              Atualmente focado em HTML, CSS, Python e Contabilidade —
+              construindo projetos reais para consolidar cada conceito aprendido em sala juntando o útil ao agradável.
+              2 anos de experiência em escritório de contabilidade e um ótimo trabalhador em equipe.
+            </p>
+
+            <div class="row g-3 mt-2">
+              <div class="col-4">
+                <div
+                  class="card card-stat text-center border rounded-3 p-3 h-100 d-flex flex-column justify-content-center">
+                  <div class="fs-2 fw-bold text-primary">2+</div>
+                  <small class="text-secondary">Projetos</small>
+                </div>
+              </div>
+              <div class="col-4">
+                <div
+                  class="card card-stat text-center border rounded-3 p-3 h-100 d-flex flex-column justify-content-center">
+                  <div class="fs-2 fw-bold text-verde">5</div>
+                  <small class="text-secondary">Tecnologias e conhecimentos</small>
+                </div>
+              </div>
+              <div class="col-4">
+                <div
+                  class="card card-stat text-center border rounded-3 p-3 h-100 d-flex flex-column justify-content-center">
+                  <div class="fs-2 fw-bold text-primary">1</div>
+                  <small class="text-secondary">Ano Dev</small>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       PROJETOS
+  ══════════════════════════════════════════════════════ -->
+  <section class="py-5 bg-fundo" id="projetos">
+    <div class="container py-4">
+
+      <h2 class="titulo-secao fw-bold text-white fs-3">Meus Projetos</h2>
+      <p class="text-secondary mb-4">
+        Trabalhos práticos desenvolvidos para consolidar HTML, CSS e Bootstrap. Clique para abrir cada projeto ou ver
+        mais detalhes.
+      </p>
+
+      <div class="row g-4">
+
+        <!-- Projeto 1: Trabalho_FILME_HTML -->
+        <div class="col-12 col-md-6">
+          <div class="card card-dark card-projeto border-0 rounded-4 h-100 overflow-hidden">
+
+            <div class="card-topo">
+              <i class="bi bi-film"></i>
+              <span class="card-topo-etiqueta">HTML &amp; CSS</span>
+            </div>
+
+            <div class="card-body p-4">
+              <h3 class="h5 fw-bold text-white mb-2">O Rei Leão — Página de Filme</h3>
+              <p class="text-secondary small lh-lg mb-3">
+                Página temática dedicada ao clássico da Disney (1994), apresentando a história do filme,
+                cards dos personagens marcantes, ficha técnica completa e design responsivo em CSS puro.
+              </p>
+
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill badge-roxo fw-normal px-2 py-1">HTML5</span>
+                <span class="badge rounded-pill badge-verde fw-normal px-2 py-1">CSS3</span>
+                <span class="badge rounded-pill badge-roxo fw-normal px-2 py-1">Grid &amp; Flexbox</span>
+                <span class="badge rounded-pill badge-verde fw-normal px-2 py-1">Responsivo</span>
+              </div>
+            </div>
+
+            <div class="card-footer card-footer-dark px-4 pb-4 pt-3 d-flex flex-wrap gap-2">
+              <a href="projetos/Trabalho_FILME_HTML/indexfilme.html" target="_blank" rel="noopener noreferrer"
+                class="btn btn-primary btn-sm rounded-pill px-3 fw-semibold">
+                <i class="bi bi-box-arrow-up-right me-1"></i>Abrir Projeto
+              </a>
+              <button type="button" class="btn btn-outline-verde btn-sm rounded-pill px-3 fw-semibold"
+                data-bs-toggle="modal" data-bs-target="#modalProjetoFilme">
+                <i class="bi bi-info-circle me-1"></i>Detalhes
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Projeto 2: Trabalho_SERIE_HTML -->
+        <div class="col-12 col-md-6">
+          <div class="card card-dark card-projeto border-0 rounded-4 h-100 overflow-hidden">
+
+            <div class="card-topo card-topo-verde">
+              <i class="bi bi-tv"></i>
+              <span class="card-topo-etiqueta">Bootstrap 5</span>
+            </div>
+
+            <div class="card-body p-4">
+              <h3 class="h5 fw-bold text-white mb-2">DARK — Página da Série</h3>
+              <p class="text-secondary small lh-lg mb-3">
+                Página informativa sobre a série alemã da Netflix, estruturada com navegação breadcrumb,
+                sinopse, galeria interativa em carrossel, cards de personagens e resumo das três temporadas.
+              </p>
+
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill badge-roxo fw-normal px-2 py-1">HTML5</span>
+                <span class="badge rounded-pill badge-verde fw-normal px-2 py-1">Bootstrap 5</span>
+                <span class="badge rounded-pill badge-roxo fw-normal px-2 py-1">Carousel</span>
+                <span class="badge rounded-pill badge-verde fw-normal px-2 py-1">Cards &amp; Breadcrumb</span>
+              </div>
+            </div>
+
+            <div class="card-footer card-footer-dark px-4 pb-4 pt-3 d-flex flex-wrap gap-2">
+              <a href="projetos/Trabalho_SERIE_HTML/indexserie.html" target="_blank" rel="noopener noreferrer"
+                class="btn btn-verde btn-sm rounded-pill px-3 fw-semibold">
+                <i class="bi bi-box-arrow-up-right me-1"></i>Abrir Projeto
+              </a>
+              <button type="button" class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-semibold"
+                data-bs-toggle="modal" data-bs-target="#modalProjetoSerie">
+                <i class="bi bi-info-circle me-1"></i>Detalhes
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+        <!--
+            Para adicionar um novo projeto no futuro, copie um dos blocos <div class="col-12 col-md-6"> acima
+            e atualize o título, descrição, badges e o caminho no href="projetos/..."
+          -->
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════════════════ -->
+  <section class="py-5 bg-superficie" id="skills">
+    <div class="container py-4">
+
+      <h2 class="titulo-secao fw-bold text-white fs-3">Tecnologias &amp; Skills</h2>
+
+      <div class="row g-3">
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+            <div class="fs-2 mb-2">🌐</div>
+            <div class="fw-semibold text-white small">HTML5</div>
+            <div class="text-secondary" style="font-size: 0.75rem;">Semântico</div>
+            <!-- Progress Bar nativo do Bootstrap -->
+            <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+              <div class="progress-bar bg-primary" role="progressbar" aria-label="Nível em HTML5" aria-valuenow="85"
+                aria-valuemin="0" aria-valuemax="100" style="width: 85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+            <div class="fs-2 mb-2">🎨</div>
+            <div class="fw-semibold text-white small">CSS3</div>
+            <div class="text-secondary" style="font-size: 0.75rem;">Flexbox &amp; Grid</div>
+            <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+              <div class="progress-bar bg-verde" role="progressbar" aria-label="Nível em CSS3" aria-valuenow="80"
+                aria-valuemin="0" aria-valuemax="100" style="width: 80%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+            <div class="fs-2 mb-2">🧾</div>
+            <div class="fw-semibold text-white small">Contabilidade</div>
+            <div class="text-secondary" style="font-size: 0.75rem;">Contábil &amp; Fiscal</div>
+            <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+              <div class="progress-bar bg-primary" role="progressbar" aria-label="Nível em Contabilidade"
+                aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+            <div class="fs-2 mb-2">⚡</div>
+            <div class="fw-semibold text-white small">JavaScript</div>
+            <div class="text-secondary" style="font-size: 0.75rem;">DOM &amp; Eventos</div>
+            <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+              <div class="progress-bar bg-verde" role="progressbar" aria-label="Nível em JavaScript" aria-valuenow="65"
+                aria-valuemin="0" aria-valuemax="100" style="width: 65%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+            <div class="fs-2 mb-2">🔷</div>
+            <div class="fw-semibold text-white small">Figma</div>
+            <div class="text-secondary" style="font-size: 0.75rem;">Prototipagem</div>
+            <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+              <div class="progress-bar bg-primary" role="progressbar" aria-label="Nível em Figma" aria-valuenow="70"
+                aria-valuemin="0" aria-valuemax="100" style="width: 70%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+            <div class="fs-2 mb-2">🐙</div>
+            <div class="fw-semibold text-white small">Git &amp; GitHub</div>
+            <div class="text-secondary" style="font-size: 0.75rem;">Controle de Versão</div>
+            <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+              <div class="progress-bar bg-verde" role="progressbar" aria-label="Nível em Git e GitHub"
+                aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" style="width: 72%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       FORMULÁRIO DE CONTATO
+  ══════════════════════════════════════════════════════ -->
+  <section class="py-5 bg-fundo" id="contato">
+    <div class="container py-4">
+
+      <h2 class="titulo-secao fw-bold text-white fs-3">Vamos Conversar?</h2>
+
+      <!-- Alert Bootstrap — aparece via JS quando há erros -->
+      <div id="alerta-erro" class="alert alert-danger alert-erro-dark d-flex align-items-center gap-2 d-none"
+        role="alert">
+        <i class="bi bi-exclamation-triangle-fill"></i>
+        <span>Revise os campos destacados antes de enviar.</span>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <form id="form-contato" novalidate>
+            <div class="row g-3">
+
+              <div class="col-12 col-md-6">
+                <label for="campo-nome" class="form-label text-secondary fw-semibold">Nome *</label>
+                <input type="text" class="form-control" id="campo-nome" placeholder="Seu nome" autocomplete="name" />
+                <div class="text-danger small d-none mt-1" id="erro-nome">
+                  <i class="bi bi-x-circle"></i> Informe seu nome.
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="campo-email" class="form-label text-secondary fw-semibold">E-mail *</label>
+                <input type="email" class="form-control" id="campo-email" placeholder="seuemail@exemplo.com"
+                  autocomplete="email" />
+                <div class="text-danger small d-none mt-1" id="erro-email">
+                  <i class="bi bi-x-circle"></i> Informe um e-mail válido.
+                </div>
+              </div>
+
+              <div class="col-12">
+                <label for="campo-assunto" class="form-label text-secondary fw-semibold">Assunto *</label>
+                <input type="text" class="form-control" id="campo-assunto" placeholder="Do que se trata?" />
+                <div class="text-danger small d-none mt-1" id="erro-assunto">
+                  <i class="bi bi-x-circle"></i> Informe o assunto.
+                </div>
+              </div>
+
+              <div class="col-12">
+                <label for="campo-mensagem" class="form-label text-secondary fw-semibold">Mensagem *</label>
+                <textarea class="form-control" id="campo-mensagem" rows="5"
+                  placeholder="Escreva sua mensagem..."></textarea>
+                <div class="text-danger small d-none mt-1" id="erro-mensagem">
+                  <i class="bi bi-x-circle"></i> Escreva sua mensagem (mínimo 10 caracteres).
+                </div>
+              </div>
+
+              <div class="col-12 text-center">
+                <button type="button" id="btn-whatsapp" class="btn btn-verde rounded-pill px-4 py-2 fw-bold me-2 mb-2">
+                  <i class="bi bi-whatsapp me-2"></i>Enviar pelo WhatsApp
+                </button>
+                <button type="button" id="btn-email"
+                  class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold mb-2">
+                  <i class="bi bi-envelope-fill me-2"></i>Enviar por E-mail
+                </button>
+              </div>
+
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER — utilitários Bootstrap + border-top
+  ══════════════════════════════════════════════════════ -->
+  <footer class="py-5 border-top bg-superficie" style="border-color: var(--borda) !important;">
+    <div class="container">
+      <div class="row align-items-center justify-content-between g-4 text-center text-md-start">
+
+        <div class="col-12 col-md-auto">
+          <span class="fs-5 fw-bold text-primary">&lt;Arthur <span class="text-verde">Mota</span>&gt;</span>
+          <p class="text-secondary small mt-1 mb-0">Estudante</p>
+        </div>
+
+        <div class="col-12 col-md-auto">
+          <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-4 mb-0">
+            <li><a href="#inicio" class="text-secondary small">Início</a></li>
+            <li><a href="#sobre" class="text-secondary small">Sobre</a></li>
+            <li><a href="#projetos" class="text-secondary small">Projetos</a></li>
+            <li><a href="#skills" class="text-secondary small">Skills</a></li>
+            <li><a href="#contato" class="text-secondary small">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-auto">
+          <div class="d-flex justify-content-center gap-3">
+            <a href="https://github.com/arthurpmota" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline-secondary rounded-circle p-2 lh-1" title="GitHub" aria-label="GitHub">
+              <i class="bi bi-github fs-5"></i>
+            </a>
+            <a href="https://linkedin.com/in/seunome" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline-secondary rounded-circle p-2 lh-1" title="LinkedIn" aria-label="LinkedIn">
+              <i class="bi bi-linkedin fs-5"></i>
+            </a>
+            <a href="https://instagram.com/arthur_pmota" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline-secondary rounded-circle p-2 lh-1" title="Instagram" aria-label="Instagram">
+              <i class="bi bi-instagram fs-5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <hr style="border-color: var(--borda);">
+      <p class="text-center text-secondary small mb-0">
+        © 2026 Arthur Mota. Feito com <i class="bi bi-heart-fill text-verde mx-1"></i> usando HTML, CSS &amp; Bootstrap.
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       MODAIS DE DETALHES DOS PROJETOS (Bootstrap Modal)
+  ══════════════════════════════════════════════════════ -->
+  <!-- Modal Projeto 1: O Rei Leão -->
+  <div class="modal fade" id="modalProjetoFilme" tabindex="-1" aria-labelledby="tituloModalFilme" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-dark rounded-4">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold text-white" id="tituloModalFilme">
+            <i class="bi bi-film text-primary me-2"></i>O Rei Leão — Página de Filme
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body text-secondary small lh-lg">
+          <p class="mb-2">
+            <strong class="text-white">Arquivos:</strong>
+            <code>indexfilme.html</code> e <code>estilofilme.css</code>
+          </p>
+          <p class="mb-2">
+            <strong class="text-white">O que foi construído:</strong>
+            Página completa com cabeçalho e destaque principal, seção da história com citação,
+            grade de 6 personagens (Simba, Mufasa, Nala, Timão e Pumba, Scar e Rafiki),
+            ficha técnica do filme e rodapé.
+          </p>
+          <p class="mb-0">
+            <strong class="text-white">Conceitos praticados:</strong>
+            Tags semânticas (<code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>,
+            <code>article</code>, <code>figure</code>),
+            variáveis CSS, Google Fonts, CSS Grid, Flexbox e media queries para celular.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3"
+            data-bs-dismiss="modal">Fechar</button>
+          <a href="projetos/Trabalho_FILME_HTML/indexfilme.html" target="_blank" rel="noopener noreferrer"
+            class="btn btn-primary btn-sm rounded-pill px-3 fw-semibold">
+            <i class="bi bi-box-arrow-up-right me-1"></i>Abrir Projeto
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Projeto 2: DARK -->
+  <div class="modal fade" id="modalProjetoSerie" tabindex="-1" aria-labelledby="tituloModalSerie" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-dark rounded-4">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold text-white" id="tituloModalSerie">
+            <i class="bi bi-tv text-verde me-2"></i>DARK — Página da Série
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body text-secondary small lh-lg">
+          <p class="mb-2">
+            <strong class="text-white">Arquivo:</strong>
+            <code>indexserie.html</code>
+          </p>
+          <p class="mb-2">
+            <strong class="text-white">O que foi construído:</strong>
+            Página temática da série <em>Dark</em> com cabeçalho escuro, trilha de navegação (Breadcrumb),
+            seção sobre a série com informações de lançamento, carrossel de imagens de Winden,
+            cards dos personagens principais e resumo das 3 temporadas.
+          </p>
+          <p class="mb-0">
+            <strong class="text-white">Conceitos praticados:</strong>
+            Grid responsivo do Bootstrap 5, componentes <code>Breadcrumb</code>, <code>Carousel</code> e
+            <code>Card</code>,
+            além de estilização customizada em tema escuro.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3"
+            data-bs-dismiss="modal">Fechar</button>
+          <a href="projetos/Trabalho_SERIE_HTML/indexserie.html" target="_blank" rel="noopener noreferrer"
+            class="btn btn-verde btn-sm rounded-pill px-3 fw-semibold">
+            <i class="bi bi-box-arrow-up-right me-1"></i>Abrir Projeto
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
