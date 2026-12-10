@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="titulo-figma">
+  <title id="titulo-figma">Ilustração do projeto pessoal Protótipo no Figma</title>
+  <rect width="640" height="360" fill="#151018"/>
+  <rect x="110" y="54" width="175" height="236" rx="18" fill="#1f1a24" stroke="#e63946" stroke-width="2.5"/>
+  <rect x="130" y="80" width="135" height="64" rx="10" fill="#e63946" opacity="0.85"/>
+  <rect x="130" y="160" width="90" height="12" rx="6" fill="#fcbf49"/>
+  <rect x="130" y="182" width="120" height="10" rx="5" fill="#f5f5f7" opacity="0.5"/>
+  <rect x="130" y="220" width="135" height="42" rx="10" fill="#2b2433" stroke="#fcbf49" stroke-width="1.5"/>
+  <path d="M 290 155 C 335 155, 325 118, 370 118" fill="none" stroke="#fcbf49" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="370" cy="118" r="6" fill="#fcbf49"/>
+  <rect x="375" y="68" width="160" height="212" rx="18" fill="#1f1a24" stroke="#fcbf49" stroke-width="2.5"/>
+  <circle cx="455" cy="128" r="32" fill="#e63946" opacity="0.9"/>
+  <rect x="405" y="178" width="100" height="12" rx="6" fill="#f5f5f7" opacity="0.85"/>
+  <rect x="415" y="200" width="80" height="10" rx="5" fill="#f5f5f7" opacity="0.5"/>
+  <rect x="405" y="228" width="100" height="30" rx="8" fill="#fcbf49"/>
+  <rect x="40" y="308" width="150" height="28" rx="14" fill="#e63946"/>
+  <text x="115" y="327" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="800">FIGMA • UI/UX</text>
+</svg>

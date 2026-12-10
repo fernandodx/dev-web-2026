@@ -1,0 +1,356 @@
+/* ══════════════════════════════════════════════════════════════════
+   PORTFÓLIO PESSOAL — estilo.css
+   Visual editorial: papel claro, tinta escura e um acento terracota.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ─── VARIÁVEIS ─────────────────────────────────────────────────── */
+:root {
+  --papel:      #f3ede1;
+  --papel-alt:  #eae2d2;
+  --tinta:      #1f1b16;
+  --suave:      #6b6254;
+  --linha:      #cdc2ab;
+  --acento:     #b4441c;
+  --erro:       #b3261e;
+
+  --fonte-titulo: "Fraunces", Georgia, serif;
+  --fonte-texto:  "Work Sans", system-ui, sans-serif;
+}
+
+/* ─── BASE ──────────────────────────────────────────────────────── */
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+body {
+  background-color: var(--papel);
+  color: var(--tinta);
+  font-family: var(--fonte-texto);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+}
+
+h2 { font-size: clamp(2rem, 4vw, 2.6rem); }
+
+.texto-suave { color: var(--suave); }
+
+.rotulo {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--acento);
+  margin-bottom: 0.75rem;
+}
+
+/* ─── SEÇÕES ────────────────────────────────────────────────────── */
+.secao      { padding: 6rem 0; }
+.secao-alt  { background-color: var(--papel-alt); }
+
+.texto-grande {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+  line-height: 1.45;
+  margin-bottom: 1.25rem;
+}
+
+/* ─── NAVBAR ────────────────────────────────────────────────────── */
+.navbar-portfolio {
+  background-color: rgba(243, 237, 225, 0.96);
+  border-bottom: 1px solid var(--linha);
+}
+
+.marca {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--tinta);
+}
+
+.navbar-portfolio .nav-link {
+  color: var(--tinta);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.navbar-portfolio .nav-link:hover { color: var(--acento); }
+
+/* ─── BOTÕES E LINKS ────────────────────────────────────────────── */
+.btn-tinta {
+  background-color: var(--tinta);
+  color: var(--papel);
+  border: 2px solid var(--tinta);
+  border-radius: 0;
+  padding: 0.8rem 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-tinta:hover,
+.btn-tinta:focus {
+  background-color: var(--acento);
+  border-color: var(--acento);
+  color: #fff;
+}
+
+.link-sublinhado {
+  font-weight: 600;
+  border-bottom: 2px solid var(--tinta);
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.link-sublinhado:hover { color: var(--acento); border-color: var(--acento); }
+
+/* ─── INÍCIO ────────────────────────────────────────────────────── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 7rem 0 4rem;
+}
+
+.hero-nome {
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.hero-nome em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--acento);
+}
+
+.hero-texto {
+  max-width: 34rem;
+  font-size: 1.2rem;
+  color: var(--suave);
+}
+
+.redes a {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--suave);
+}
+
+.redes a:hover { color: var(--acento); }
+
+/* Foto com moldura deslocada */
+.foto {
+  position: relative;
+  max-width: 380px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 992px) {
+  .foto { margin-right: 0; }
+}
+
+.foto::before {
+  content: "";
+  position: absolute;
+  inset: 16px -16px -16px 16px;
+  border: 2px solid var(--tinta);
+  z-index: 0;
+}
+
+.foto img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background-color: var(--papel-alt);
+}
+
+/* ─── SOBRE ─────────────────────────────────────────────────────── */
+.ficha { margin: 2.5rem 0 0; }
+
+.ficha > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 2rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--linha);
+}
+
+.ficha > div:last-child { border-bottom: 1px solid var(--linha); }
+
+.ficha dt {
+  flex: 0 0 8rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--suave);
+  padding-top: 0.2rem;
+}
+
+.ficha dd { margin: 0; flex: 1; }
+
+/* ─── PROJETOS ──────────────────────────────────────────────────── */
+.lista-projetos { border-bottom: 1px solid var(--tinta); }
+
+.projeto {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr 2rem;
+  gap: 1rem;
+  align-items: start;
+  padding: 2rem 0;
+  border-top: 1px solid var(--tinta);
+  transition: padding-left 0.25s, background-color 0.25s;
+}
+
+.projeto:hover {
+  padding-left: 1rem;
+  background-color: var(--papel-alt);
+}
+
+.projeto-num {
+  font-family: var(--fonte-titulo);
+  font-size: 1.1rem;
+  color: var(--acento);
+  padding-top: 0.35rem;
+}
+
+.projeto-corpo { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.projeto-titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.15;
+}
+
+.projeto-desc { color: var(--suave); max-width: 40rem; }
+
+.etiquetas { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+
+.etiquetas span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--tinta);
+  padding: 0.1rem 0.6rem;
+}
+
+.projeto-seta {
+  font-size: 1.5rem;
+  line-height: 1;
+  padding-top: 0.3rem;
+  transition: transform 0.25s, color 0.25s;
+}
+
+.projeto:hover .projeto-seta { transform: translateX(4px); color: var(--acento); }
+
+/* ─── SKILLS ────────────────────────────────────────────────────── */
+.skill {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--linha);
+}
+
+@media (min-width: 768px) {
+  .skills > div:first-child .skill { margin-right: 2rem; }
+  .skills > div:last-child  .skill { margin-left: 2rem; }
+}
+
+.skill-nome {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.skill-nota { color: var(--suave); font-size: 0.95rem; text-align: right; }
+
+/* ─── FORMULÁRIO ────────────────────────────────────────────────── */
+.form-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--suave);
+  margin-bottom: 0;
+}
+
+.form-control {
+  background-color: transparent;
+  color: var(--tinta);
+  border: 0;
+  border-bottom: 2px solid var(--tinta);
+  border-radius: 0;
+  padding: 0.5rem 0;
+  font-size: 1.05rem;
+}
+
+.form-control:focus {
+  background-color: transparent;
+  color: var(--tinta);
+  box-shadow: none;
+  border-bottom-color: var(--acento);
+}
+
+.form-control::placeholder { color: #a09680; }
+
+textarea.form-control { resize: vertical; min-height: 7rem; }
+
+.erro {
+  color: var(--erro);
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-top: 0.35rem;
+}
+
+.campo-invalido { border-bottom-color: var(--erro) !important; }
+
+.alert-danger {
+  background-color: #f4d9d2;
+  color: #7a1d12;
+  border: 0;
+  border-left: 4px solid var(--erro);
+  border-radius: 0;
+  margin-bottom: 2rem;
+}
+
+/* ─── RODAPÉ ────────────────────────────────────────────────────── */
+.rodape {
+  border-top: 1px solid var(--tinta);
+  padding: 2rem 0;
+  font-size: 0.9rem;
+  color: var(--suave);
+}
+
+/* ─── RESPONSIVO ────────────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .secao { padding: 4rem 0; }
+
+  .navbar-portfolio .navbar-collapse { padding: 0.5rem 0 1rem; }
+
+  .projeto { grid-template-columns: 2.5rem 1fr; }
+  .projeto-seta { display: none; }
+
+  .skill { flex-direction: column; gap: 0; }
+  .skill-nota { text-align: left; }
+
+  .ficha dt { flex-basis: 100%; }
+}

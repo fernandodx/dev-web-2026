@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas — Kayo Muller</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    body { background: #090d16; color: #f8fafc; display: flex; justify-content: center; padding: 4rem 1rem; min-height: 100vh; }
+    .box { background: #131b2e; padding: 2rem; border-radius: 14px; width: 100%; max-width: 500px; border: 1px solid #243049; height: fit-content; }
+    h1 { font-size: 1.6rem; margin-bottom: 0.4rem; color: #818cf8; }
+    p { color: #94a3b8; font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .input-group { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+    input { flex: 1; padding: 0.8rem 1rem; border-radius: 8px; border: 1px solid #243049; background: #0b101d; color: white; font-size: 0.95rem; }
+    input:focus { outline: none; border-color: #6366f1; }
+    button { padding: 0.8rem 1.25rem; border: none; border-radius: 8px; background: #6366f1; color: white; font-weight: 600; cursor: pointer; }
+    button:hover { background: #4f46e5; }
+    ul { list-style: none; }
+    li { display: flex; justify-content: space-between; align-items: center; background: #0b101d; padding: 0.85rem 1rem; border-radius: 8px; margin-bottom: 0.6rem; border: 1px solid #243049; }
+    li.feito span { text-decoration: line-through; color: #64748b; }
+    .btn-del { background: #ef4444; padding: 0.4rem 0.75rem; font-size: 0.8rem; }
+    .btn-del:hover { background: #dc2626; }
+    a { display: inline-block; margin-top: 1.5rem; color: #818cf8; text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Lista de Tarefas (To-Do)</h1>
+    <p>Clique na tarefa para marcar como concluída.</p>
+    <div class="input-group">
+      <input type="text" id="nova-tarefa" placeholder="Digite uma nova tarefa...">
+      <button onclick="adicionar()">Adicionar</button>
+    </div>
+    <ul id="lista"></ul>
+    <a href="index.html">&larr; Voltar ao Portfólio</a>
+  </div>
+  <script>
+    const lista = document.getElementById('lista');
+    const input = document.getElementById('nova-tarefa');
+    function adicionar() {
+      if (!input.value.trim()) return;
+      const li = document.createElement('li');
+      li.innerHTML = `<span onclick="this.parentElement.classList.toggle('feito')" style="cursor:pointer; flex:1;">${input.value}</span> <button class="btn-del" onclick="this.parentElement.remove()">Excluir</button>`;
+      lista.appendChild(li);
+      input.value = '';
+    }
+    input.addEventListener('keypress', e => { if (e.key === 'Enter') adicionar(); });
+  </script>
+</body>
+</html>

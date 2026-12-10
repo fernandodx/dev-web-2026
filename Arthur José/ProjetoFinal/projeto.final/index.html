@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal de Arthur José de Faria, estudante de Análise e Desenvolvimento de Sistemas no CEUB em Brasília.">
+  <title>Arthur José de Faria | Portfólio Pessoal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Link de atalho para acessibilidade via teclado -->
+  <a class="pular-conteudo" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- Cabeçalho fixo com navegação principal -->
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a class="marca" href="#sobre">
+        <span class="marca__ponto" aria-hidden="true"></span>
+        <span>Arthur<span class="marca__destaque">.dev</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="btn-menu"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+      >
+        <span class="menu-toggle__barra"></span>
+        <span class="menu-toggle__barra"></span>
+        <span class="menu-toggle__barra"></span>
+      </button>
+
+      <nav class="navegacao" id="menu-principal" aria-label="Navegação principal">
+        <ul class="navegacao__lista">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Seção de apresentação pessoal -->
+    <section id="sobre" class="secao secao--hero">
+      <div class="container hero">
+        <div class="hero__texto">
+          <p class="hero__etiqueta">Brasília, DF • Análise e Desenvolvimento de Sistemas (CEUB)</p>
+          <h1 class="hero__titulo">
+            Olá, eu sou <span class="texto-destaque">Arthur José de Faria</span>
+          </h1>
+          <p class="hero__descricao">
+            Estudante de Análise e Desenvolvimento de Sistemas no CEUB, em Brasília, com foco em
+            desenvolvimento front-end e design de interfaces. Tenho experiência na criação de páginas
+            responsivas com HTML semântico, CSS moderno, JavaScript puro e prototipação no Figma.
+            Busco transformar ideias em aplicações web claras, rápidas e acessíveis.
+          </p>
+
+          <div class="hero__acoes">
+            <a class="btn btn-primario" href="#projetos">Ver projetos</a>
+            <a class="btn btn-secundario" href="#contato">Entrar em contato</a>
+          </div>
+
+          <ul class="redes" aria-label="Links diretos">
+            <li>
+              <a href="https://github.com/arthur-josee07" target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="mailto:arthur.josee07@sempreceub.com">
+                arthur.josee07@sempreceub.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero__foto-moldura">
+          <img
+            src="img/foto-perfil.png"
+            alt="Foto de perfil de Arthur José de Faria"
+            class="hero__foto"
+            width="380"
+            height="460"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- Seção de habilidades técnicas -->
+    <section id="habilidades" class="secao secao--alternada">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="secao__subtitulo">Competências</p>
+          <h2 class="secao__titulo">Tecnologias que utilizo</h2>
+        </header>
+
+        <div class="grade-habilidades">
+          <article class="habilidade-card">
+            <h3>HTML5 Semântico</h3>
+            <p>Estrutura acessível com uso correto de tags semânticas, formulários e SEO básico.</p>
+          </article>
+          <article class="habilidade-card">
+            <h3>CSS3 &amp; Layouts</h3>
+            <p>Estilização organizada com variáveis no <code>:root</code>, Flexbox, CSS Grid e design responsivo.</p>
+          </article>
+          <article class="habilidade-card">
+            <h3>JavaScript Puro</h3>
+            <p>Manipulação do DOM, validação de formulários, eventos e lógica de aplicações web.</p>
+          </article>
+          <article class="habilidade-card">
+            <h3>Bootstrap &amp; Figma</h3>
+            <p>Construção ágil de componentes responsivos e prototipação de interfaces centradas no usuário.</p>
+          </article>
+          <article class="habilidade-card">
+            <h3>C#</h3>
+            <p>Programação orientada a objetos, lógica de back-end e desenvolvimento de aplicações no ecossistema .NET.</p>
+          </article>
+          <article class="habilidade-card">
+            <h3>Python</h3>
+            <p>Desenvolvimento de scripts, automação de tarefas, lógica de programação e análise de dados.</p>
+          </article>
+          <article class="habilidade-card">
+            <h3>MySQL</h3>
+            <p>Modelagem relacional, criação de tabelas, consultas SQL e gerenciamento de bancos de dados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de projetos desenvolvidos em sala e projeto pessoal -->
+    <section id="projetos" class="secao">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="secao__subtitulo">Portfólio</p>
+          <h2 class="secao__titulo">Projetos em destaque</h2>
+          <p class="secao__resumo">
+            Trabalhos práticos desenvolvidos durante a disciplina de Desenvolvimento Web e projeto pessoal no Figma.
+          </p>
+        </header>
+
+        <div class="grade-projetos">
+          <!-- Projeto 1 -->
+          <article class="projeto-card">
+            <div class="projeto-card__midia">
+              <img
+                src="img/projeto-filme.svg"
+                alt="Ilustração do projeto Página de Filme sobre Interestelar"
+                loading="lazy"
+              >
+            </div>
+            <div class="projeto-card__corpo">
+              <h3 class="projeto-card__titulo">Página de Filme — Interestelar</h3>
+              <p class="projeto-card__descricao">
+                Página temática dedicada ao filme Interestelar (2014), com sinopse, ficha técnica e grade de elenco.
+              </p>
+              <ul class="projeto-card__tags" aria-label="Tecnologias usadas">
+                <li>HTML Semântico</li>
+                <li>CSS Variáveis (:root)</li>
+                <li>Flexbox &amp; Grid</li>
+              </ul>
+              <a
+                class="projeto-card__link"
+                href="https://github.com/arthur-josee07/dev-web-2026/tree/main/Arthur%20Jos%C3%A9/Atividades/Atividade-Filme"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver código no GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="projeto-card">
+            <div class="projeto-card__midia">
+              <img
+                src="img/projeto-serie.svg"
+                alt="Ilustração do projeto Página de Série sobre Stranger Things"
+                loading="lazy"
+              >
+            </div>
+            <div class="projeto-card__corpo">
+              <h3 class="projeto-card__titulo">Página de Série — Stranger Things</h3>
+              <p class="projeto-card__descricao">
+                Site responsivo sobre a série Stranger Things utilizando componentes de navegação, carrossel de destaques e cartões de elenco.
+              </p>
+              <ul class="projeto-card__tags" aria-label="Tecnologias usadas">
+                <li>HTML Semântico</li>
+                <li>Bootstrap 5</li>
+                <li>Card, Breadcrumb &amp; Carousel</li>
+              </ul>
+              <a
+                class="projeto-card__link"
+                href="https://github.com/arthur-josee07/dev-web-2026/tree/main/Arthur%20Jos%C3%A9/Atividades/Atividade-Serie"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver código no GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="projeto-card">
+            <div class="projeto-card__midia">
+              <img
+                src="img/projeto-todo.svg"
+                alt="Ilustração do projeto Lista de Tarefas em JavaScript"
+                loading="lazy"
+              >
+            </div>
+            <div class="projeto-card__corpo">
+              <h3 class="projeto-card__titulo">Lista de Tarefas (To-Do)</h3>
+              <p class="projeto-card__descricao">
+                Aplicação interativa para organização diária com adição dinâmica de itens, marcação de conclusão e exclusão via DOM.
+              </p>
+              <ul class="projeto-card__tags" aria-label="Tecnologias usadas">
+                <li>JavaScript</li>
+                <li>DOM &amp; Eventos</li>
+                <li>HTML5</li>
+              </ul>
+              <a
+                class="projeto-card__link"
+                href="https://github.com/arthur-josee07/dev-web-2026/tree/main/Arthur%20Jos%C3%A9/Aulas/aula-js"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver código no GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- Projeto 4 (Pessoal) -->
+          <article class="projeto-card">
+            <div class="projeto-card__midia">
+              <img
+                src="img/projeto-figma.svg"
+                alt="Ilustração do projeto pessoal prototipado no Figma"
+                loading="lazy"
+              >
+            </div>
+            <div class="projeto-card__corpo">
+              <h3 class="projeto-card__titulo">Protótipo Interativo — Projeto Pessoal</h3>
+              <p class="projeto-card__descricao">
+                Protótipo navegável de interface desenvolvido no Figma com foco em fluxo de usuário, hierarquia visual e experiência mobile.
+              </p>
+              <ul class="projeto-card__tags" aria-label="Tecnologias usadas">
+                <li>Figma</li>
+                <li>UI/UX Design</li>
+                <li>Protótipo Interativo</li>
+              </ul>
+              <a
+                class="projeto-card__link"
+                href="https://www.figma.com/proto/OkFFvaIrcL9FzgBSz1b3Na?node-id=0-1&t=TIJNtgCXcFy4ZqF0-6"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Abrir protótipo no Figma →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de contato com validação em JavaScript puro e integração WhatsApp -->
+    <section id="contato" class="secao secao--alternada">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <p class="secao__subtitulo">Contato</p>
+          <h2 class="secao__titulo">Vamos conversar?</h2>
+          <p class="secao__resumo">
+            Preencha o formulário abaixo para enviar sua mensagem ou iniciar uma conversa direta pelo WhatsApp.
+          </p>
+        </header>
+
+        <div class="contato-grade">
+          <aside class="contato-info">
+            <h3>Informações diretas</h3>
+            <p>Disponível para projetos acadêmicos, freelas e oportunidades de estágio em Brasília ou remoto.</p>
+
+            <dl class="contato-lista">
+              <div class="contato-lista__item">
+                <dt>E-mail</dt>
+                <dd>
+                  <a href="mailto:arthur.josee07@sempreceub.com">arthur.josee07@sempreceub.com</a>
+                </dd>
+              </div>
+              <div class="contato-lista__item">
+                <dt>WhatsApp</dt>
+                <dd>
+                  <a href="https://wa.me/5561984445643" target="_blank" rel="noopener noreferrer">(61) 98444-5643</a>
+                </dd>
+              </div>
+              <div class="contato-lista__item">
+                <dt>GitHub</dt>
+                <dd>
+                  <a href="https://github.com/arthur-josee07" target="_blank" rel="noopener noreferrer">github.com/arthur-josee07</a>
+                </dd>
+              </div>
+              <div class="contato-lista__item">
+                <dt>Localização</dt>
+                <dd>Brasília — DF</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <form id="form-contato" class="formulario" novalidate>
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome completo"
+                autocomplete="name"
+                aria-describedby="erro-nome"
+              >
+              <span class="erro-msg" id="erro-nome" aria-live="polite"></span>
+            </div>
+
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="seuemail@exemplo.com"
+                autocomplete="email"
+                aria-describedby="erro-email"
+              >
+              <span class="erro-msg" id="erro-email" aria-live="polite"></span>
+            </div>
+
+            <div class="campo">
+              <label for="assunto">Assunto</label>
+              <input
+                type="text"
+                id="assunto"
+                name="assunto"
+                placeholder="Ex.: Oportunidade de estágio ou projeto"
+                aria-describedby="erro-assunto"
+              >
+              <span class="erro-msg" id="erro-assunto" aria-live="polite"></span>
+            </div>
+
+            <div class="campo">
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="4"
+                placeholder="Escreva sua mensagem (mínimo de 10 caracteres)"
+                aria-describedby="erro-mensagem"
+              ></textarea>
+              <span class="erro-msg" id="erro-mensagem" aria-live="polite"></span>
+            </div>
+
+            <div class="formulario__acoes">
+              <button type="submit" class="btn btn-primario">Enviar mensagem</button>
+              <button type="button" id="btn-whatsapp" class="btn btn-whatsapp">
+                Enviar pelo WhatsApp
+              </button>
+            </div>
+
+            <p id="status-formulario" class="status-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__conteudo">
+      <p>&copy; 2026 Arthur José de Faria • Brasília, DF • CEUB</p>
+      <ul class="rodape__links">
+        <li><a href="https://github.com/arthur-josee07" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="mailto:arthur.josee07@sempreceub.com">E-mail</a></li>
+        <li><a href="#sobre">Voltar ao topo</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

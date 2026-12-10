@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Arthur Queiroz, estudante de Análise e Desenvolvimento de Sistemas no CEUB.">
+  <title>Arthur Queiroz | Portfólio</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#inicio">Ir para o conteúdo</a>
+  <header class="topo">
+    <div class="container navegacao">
+      <a class="marca" href="#inicio"><span>AQ</span> Arthur Queiroz</a>
+      <nav aria-label="Principal"><ul>
+        <li><a href="#sobre">Sobre</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#contato">Contato</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="container hero" aria-labelledby="titulo">
+      <div>
+        <p class="rotulo">PORTFÓLIO • BRASÍLIA, DF</p>
+        <h1 id="titulo">Arthur<br><span>Queiroz.</span></h1>
+        <p class="introducao">Estudante de Análise e Desenvolvimento de Sistemas no CEUB, com experiência em suporte técnico e interesse por desenvolvimento web e automação.</p>
+        <div class="acoes"><a class="botao" href="#projetos">Explorar projetos <span aria-hidden="true">↘</span></a><a class="botao secundario" href="https://github.com/ArthurFelipeQueiroz">GitHub ↗</a></div>
+      </div>
+      <div class="retrato"><img src="assets/arthur-queiroz.jpg" alt="Foto de perfil de Arthur Queiroz" width="563" height="1000"></div>
+    </section>
+    <section class="faixa" id="sobre">
+      <div class="container sobre">
+        <div><p class="rotulo">01 / SOBRE</p><h2>Da resolução de chamados ao código.</h2></div>
+        <div><p>Sou Arthur Felipe Queiroz Costa. Trabalhei com atendimento de primeiro nível, configuração de computadores e solução de problemas em Windows e Microsoft 365. Na faculdade, pratico HTML, CSS e JavaScript em projetos que consigo abrir e testar no navegador.</p>
+        <ul class="tags"><li>HTML e CSS</li><li>JavaScript</li><li>Git e GitHub</li><li>Suporte N1</li></ul></div>
+      </div>
+    </section>
+    <section class="container secao" id="projetos">
+      <p class="rotulo">02 / PROJETOS</p><h2>Projetos selecionados</h2>
+      <div class="grade">
+        <article class="cartao"><div class="capa filme"><span aria-hidden="true">01</span></div><div class="miolo"><p class="rotulo">ATIVIDADE • FILME</p><h3>Interestelar</h3><p>Página responsiva com sinopse e uma seção sobre por que escolhi o filme.</p><a href="projetos/atividade-filme/">Abrir projeto ↗</a></div></article>
+        <article class="cartao"><div class="capa serie"><span aria-hidden="true">02</span></div><div class="miolo"><p class="rotulo">ATIVIDADE • SÉRIE</p><h3>O Mentalista</h3><p>Página com sinopse, elenco e ficha da série usando componentes do Bootstrap.</p><a href="projetos/atividade-serie/">Abrir projeto ↗</a></div></article>
+        <article class="cartao"><div class="capa tarefas"><span aria-hidden="true">03</span></div><div class="miolo"><p class="rotulo">JAVASCRIPT</p><h3>Lista de tarefas</h3><p>Adicione tarefas, marque como concluídas e mantenha a lista salva neste navegador.</p><a href="projetos/tarefas/">Abrir projeto ↗</a></div></article>
+        <article class="cartao"><div class="capa checkin"><span aria-hidden="true">04</span></div><div class="miolo"><p class="rotulo">PROJETO EM EQUIPE</p><h3>Conferência ONE</h3><p>Publiquei no GitHub Pages a interface de check-in. Em colaboração, Gustavo ficou responsável pela API e pelo banco de dados.</p></div></article>
+      </div>
+    </section>
+    <section id="contato" class="faixa">
+      <div class="container secao contato">
+        <div><p class="rotulo">03 / CONTATO</p><h2>Vamos conversar?</h2><p>Preencha os campos. O botão abre uma conversa com a mensagem pronta para você revisar e enviar.</p></div>
+        <form id="form-contato" novalidate>
+          <div class="dupla">
+            <div><label for="campo-nome">Nome</label><input id="campo-nome" name="nome" autocomplete="name" required aria-describedby="erro-nome"><p id="erro-nome" class="erro d-none">Informe seu nome.</p></div>
+            <div><label for="campo-email">E-mail</label><input id="campo-email" name="email" type="email" autocomplete="email" required aria-describedby="erro-email"><p id="erro-email" class="erro d-none">Informe um e-mail com @.</p></div>
+          </div>
+          <label for="campo-assunto">Assunto</label><input id="campo-assunto" name="assunto" required aria-describedby="erro-assunto"><p id="erro-assunto" class="erro d-none">Informe o assunto.</p>
+          <label for="campo-mensagem">Mensagem</label><textarea id="campo-mensagem" name="mensagem" rows="5" minlength="10" required aria-describedby="erro-mensagem"></textarea><p id="erro-mensagem" class="erro d-none">Escreva pelo menos 10 caracteres.</p>
+          <p id="alerta-erro" class="erro d-none" role="alert">Revise os campos destacados antes de continuar.</p>
+          <button class="botao" id="btn-whatsapp" type="submit">Abrir no WhatsApp ↗</button>
+          <p id="status-contato" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="container rodape"><span>© 2026 Arthur Queiroz</span><a href="#inicio">Voltar ao início ↑</a></footer>
+</body>
+</html>

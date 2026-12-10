@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Portfólio de Daddo Rômulo Bastos Lima, estudante de Desenvolvimento de Interfaces."/>
+    <title>Daddo Lima — Portfólio</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+    <!-- Nosso CSS customizado (sempre DEPOIS do Bootstrap) -->
+    <link rel="stylesheet" href="estilo.css"/>
+  </head>
+  <body>
+
+
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav class="navbar navbar-expand-md navbar-portfolio fixed-top">
+      <div class="container">
+
+        <a class="navbar-brand marca" href="#inicio">Daddo Lima</a>
+
+        <button
+          class="navbar-toggler border-0 px-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-md-4">
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+
+    <!-- ══════════════ INÍCIO ══════════════ -->
+    <header class="hero" id="inicio">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-12 col-lg-7 order-2 order-lg-1">
+            <p class="rotulo">Portfólio · 2026</p>
+
+            <h1 class="hero-nome">
+              Daddo Rômulo<br>
+              <em>Bastos Lima</em>
+            </h1>
+
+            <p class="hero-texto">
+              Estudante de Desenvolvimento de Interfaces. Escrevo HTML, CSS e JavaScript
+              e gosto de transformar uma ideia em uma página que funciona bem no celular
+              e no computador.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-4 mt-4">
+              <a href="#projetos" class="btn btn-tinta">Ver projetos</a>
+              <a href="#contato" class="link-sublinhado">Falar comigo</a>
+            </div>
+
+            <ul class="redes list-unstyled d-flex gap-4 mt-5 mb-0">
+              <li><a href="https://instagram.com/_.Daddo7" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://wa.me/5561991597945" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg-5 order-1 order-lg-2">
+            <figure class="foto mb-0">
+              <img src="assets/img/user.jpg" alt="Daddo fotografando com uma câmera, em uma paisagem de montanhas" width="418" height="560"/>
+            </figure>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+
+    <!-- ══════════════ SOBRE ══════════════ -->
+    <section class="secao secao-alt" id="sobre">
+      <div class="container">
+        <div class="row g-5">
+
+          <div class="col-12 col-md-4">
+            <p class="rotulo">01 — Sobre</p>
+            <h2>Quem sou eu</h2>
+          </div>
+
+          <div class="col-12 col-md-8">
+            <p class="texto-grande">
+              Sou o Daddo Rômulo, estudante de Desenvolvimento de Interfaces. Gosto de
+              tecnologia e de construir páginas responsivas que unem boa aparência e
+              funcionamento.
+            </p>
+            <p>
+              Hoje estou focado em HTML, CSS, Bootstrap e JavaScript. Aprendo fazendo:
+              cada conceito visto em sala vira um projeto de verdade, como os que estão
+              logo abaixo.
+            </p>
+
+            <dl class="ficha">
+              <div><dt>Estudo</dt><dd>Desenvolvimento de Interfaces</dd></div>
+              <div><dt>Foco atual</dt><dd>HTML, CSS, Bootstrap e JavaScript</dd></div>
+              <div><dt>Instagram</dt><dd>@_.Daddo7</dd></div>
+            </dl>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════ PROJETOS ══════════════ -->
+    <section class="secao" id="projetos">
+      <div class="container">
+
+        <div class="mb-5">
+          <p class="rotulo">02 — Projetos</p>
+          <h2>Trabalhos feitos até aqui</h2>
+        </div>
+
+        <ol class="lista-projetos list-unstyled mb-0">
+
+          <li>
+            <a class="projeto" href="projetos/rei-leao/index.html">
+              <span class="projeto-num">01</span>
+              <span class="projeto-corpo">
+                <strong class="projeto-titulo">O Rei Leão (1994)</strong>
+                <span class="projeto-desc">Página sobre o filme, com sinopse, ficha técnica e elenco de vozes. Feita em sala de aula.</span>
+                <span class="etiquetas"><span>HTML</span><span>CSS</span><span>Grid</span></span>
+              </span>
+              <span class="projeto-seta" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="projeto" href="projetos/game-of-thrones/index.html">
+              <span class="projeto-num">02</span>
+              <span class="projeto-corpo">
+                <strong class="projeto-titulo">Game of Thrones</strong>
+                <span class="projeto-desc">Página da série com carrossel de destaques, elenco principal e temporadas. Feita em sala de aula.</span>
+                <span class="etiquetas"><span>HTML</span><span>CSS</span><span>Bootstrap</span></span>
+              </span>
+              <span class="projeto-seta" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+
+          <li>
+            <a class="projeto" href="#inicio">
+              <span class="projeto-num">03</span>
+              <span class="projeto-corpo">
+                <strong class="projeto-titulo">Portfólio pessoal</strong>
+                <span class="projeto-desc">Este site: responsivo, com formulário validado e envio da mensagem pelo WhatsApp.</span>
+                <span class="etiquetas"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span></span>
+              </span>
+              <span class="projeto-seta" aria-hidden="true">&uarr;</span>
+            </a>
+          </li>
+
+        </ol>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════ SKILLS ══════════════ -->
+    <section class="secao secao-alt" id="skills">
+      <div class="container">
+
+        <div class="mb-5">
+          <p class="rotulo">03 — Skills</p>
+          <h2>Com o que eu trabalho</h2>
+        </div>
+
+        <div class="row g-0 skills">
+          <div class="col-12 col-md-6">
+            <div class="skill"><span class="skill-nome">HTML5</span><span class="skill-nota">Estrutura semântica</span></div>
+            <div class="skill"><span class="skill-nome">CSS3</span><span class="skill-nota">Flexbox, Grid e responsividade</span></div>
+            <div class="skill"><span class="skill-nome">Bootstrap</span><span class="skill-nota">Grid e componentes</span></div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div class="skill"><span class="skill-nome">JavaScript</span><span class="skill-nota">DOM, eventos e validação</span></div>
+            <div class="skill"><span class="skill-nome">Git e GitHub</span><span class="skill-nota">Versionamento e GitHub Pages</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════ CONTATO ══════════════ -->
+    <section class="secao" id="contato">
+      <div class="container">
+        <div class="row g-5">
+
+          <div class="col-12 col-md-4">
+            <p class="rotulo">04 — Contato</p>
+            <h2>Vamos conversar?</h2>
+            <p class="mt-3 texto-suave">
+              Preencha o formulário e a mensagem segue direto para o meu WhatsApp.
+            </p>
+          </div>
+
+          <div class="col-12 col-md-8">
+
+            <div id="alerta-erro" class="alert alert-danger d-none" role="alert">
+              Revise os campos destacados antes de enviar.
+            </div>
+
+            <form id="form-contato" novalidate>
+              <div class="row g-4">
+
+                <div class="col-12 col-md-6">
+                  <label for="campo-nome" class="form-label">Nome *</label>
+                  <input type="text" class="form-control" id="campo-nome" placeholder="Como posso te chamar?"/>
+                  <div class="erro d-none" id="erro-nome">Informe seu nome.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="campo-email" class="form-label">E-mail *</label>
+                  <input type="email" class="form-control" id="campo-email" placeholder="voce@exemplo.com"/>
+                  <div class="erro d-none" id="erro-email">Informe um e-mail válido (com @).</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-assunto" class="form-label">Assunto *</label>
+                  <input type="text" class="form-control" id="campo-assunto" placeholder="Do que se trata?"/>
+                  <div class="erro d-none" id="erro-assunto">Informe o assunto.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-mensagem" class="form-label">Mensagem *</label>
+                  <textarea class="form-control" id="campo-mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                  <div class="erro d-none" id="erro-mensagem">Escreva sua mensagem (mínimo 10 caracteres).</div>
+                </div>
+
+                <div class="col-12">
+                  <button type="button" id="btn-whatsapp" class="btn btn-tinta">
+                    Enviar pelo WhatsApp
+                  </button>
+                </div>
+
+              </div>
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════ RODAPÉ ══════════════ -->
+    <footer class="rodape">
+      <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>© 2026 Daddo Rômulo Bastos Lima</span>
+        <span>Feito com HTML, CSS, Bootstrap e JavaScript</span>
+      </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
