@@ -122,6 +122,8 @@ article {
     cursor: pointer;
     transition: 
     transform 0.5s ease-in-out, 
+<<<<<<< HEAD
+=======
   --primary-color: #4f46e5; /* Cor primaria */
   --secondary-color: #06b6d4;
   --bg-color: #e3e4e4;
@@ -245,6 +247,7 @@ article {
   cursor: pointer;
   transition:
     transform 0.2s ease-in-out,
+>>>>>>> 261734fae61aef26499d49532f49c736ae09a707
     box-shadow 0.5s ease;
 }
 
@@ -337,6 +340,9 @@ footer {
     main {
         grid-template-columns: 1fr;
     }
+<<<<<<< HEAD
+}
+=======
 }
   transform: translateY(-5px);
   box-shadow: 0 10px 20px -5px var(--border-color);
@@ -427,3 +433,4 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+>>>>>>> 261734fae61aef26499d49532f49c736ae09a707

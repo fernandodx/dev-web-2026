@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Pedro Wallans — estudante de Análise e Desenvolvimento de Sistemas no CEUB, com projetos em HTML, CSS, Bootstrap e JavaScript."
+    />
+    <title>Pedro Wallans — Portfólio</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff4fa3'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-family='Arial' font-size='48' font-weight='800' fill='%232a0a1f'%3EPW%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- Nosso CSS customizado (sempre DEPOIS do Bootstrap) -->
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#menu"
+    data-bs-root-margin="-40% 0px -55% 0px"
+    data-bs-threshold="0,0.1"
+    tabindex="0"
+  >
+    <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+    <nav class="navbar navbar-expand-lg navbar-portfolio fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-5" href="#inicio">
+          &lt;PedroWallans /&gt;
+        </a>
+
+        <!-- Botão hamburguer — aparece só no mobile -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
+          <i class="bi bi-list text-white fs-4"></i>
+        </button>
+
+        <!-- Links — colapsam no mobile (o destaque do item ativo é automático via ScrollSpy) -->
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="#inicio">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projetos">Projetos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contato">Contato</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ══════════════════════════════════════════════════════
+       HERO — APRESENTAÇÃO
+  ══════════════════════════════════════════════════════ -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <!-- Coluna de texto -->
+          <div class="col-12 col-lg-7 order-2 order-lg-1">
+            <span
+              class="badge rounded-pill text-bg-primary mb-3 fs-6 fw-normal px-3 py-2"
+            >
+              👋 Olá, mundo!
+            </span>
+
+            <h1 class="hero-nome text-white mt-2">
+              Eu sou<br />
+              <span class="texto-gta">Pedro Wallans</span>
+            </h1>
+
+            <p class="lead text-secondary mt-3">
+              Estudante do CEUB, cursando Análise e Desenvolvimento de Sistemas.
+              Gosto de criar interfaces bonitas, funcionais e
+              responsivas, transformando ideias em páginas que funcionam em
+              qualquer tela.
+            </p>
+
+            <!-- Redes sociais -->
+            <div class="d-flex gap-3 mt-4">
+              <a
+                href="https://github.com/pedrowallans"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="GitHub"
+                aria-label="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/pedrowallans/"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="LinkedIn"
+                aria-label="LinkedIn"
+              >
+                <i class="bi bi-linkedin fs-5"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/pwfex/"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="Instagram"
+                aria-label="Instagram"
+              >
+                <i class="bi bi-instagram fs-5"></i>
+              </a>
+              <a
+                href="https://wa.me/5561983786181"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="WhatsApp"
+                aria-label="WhatsApp"
+              >
+                <i class="bi bi-whatsapp fs-5"></i>
+              </a>
+              <a
+                href="mailto:pedrowallans@gmail.com"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="E-mail"
+                aria-label="E-mail"
+              >
+                <i class="bi bi-envelope-fill fs-5"></i>
+              </a>
+            </div>
+
+            <!-- Botões de ação -->
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a
+                href="#projetos"
+                class="btn btn-primary rounded-pill px-4 py-2 fw-bold"
+              >
+                <i class="bi bi-grid-1x2-fill me-2"></i>Ver Projetos
+              </a>
+              <a
+                href="#contato"
+                class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold"
+              >
+                <i class="bi bi-chat-dots-fill me-2"></i>Falar Comigo
+              </a>
+            </div>
+          </div>
+
+          <!-- Coluna da foto -->
+          <div class="col-12 col-lg-5 order-1 order-lg-2 text-center">
+            <!--
+              Coloque sua foto em assets/img/user.jpeg (imagem quadrada).
+              Enquanto ela não existir, aparece a imagem provisória "PW".
+            -->
+            <img
+              src="assets/img/user.jpeg"
+              onerror="this.onerror=null;this.src='assets/img/user-placeholder.svg'"
+              alt="Foto de perfil de Pedro Wallans"
+              class="foto-perfil mx-auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+       SOBRE MIM
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="sobre">
+      <div class="container py-4">
+        <h2 class="titulo-secao fw-bold text-white fs-3">Sobre Mim</h2>
+
+        <div class="row g-4 align-items-start">
+          <!-- Foto -->
+          <div class="col-12 col-md-5">
+            <img
+              src="assets/img/user.jpeg"
+              onerror="this.onerror=null;this.src='assets/img/user-placeholder.svg'"
+              alt="Pedro Wallans"
+              class="img-fluid rounded-4 w-100"
+            />
+          </div>
+
+          <!-- Card de texto + stats -->
+          <div class="col-12 col-md-7">
+            <div class="card card-dark border-0 rounded-4 p-4">
+              <h3 class="fw-bold text-white mb-3">Desenvolvedor & Estudante</h3>
+
+              <p class="text-secondary lh-lg">
+                Olá! Sou Pedro, estudante de Análise e Desenvolvimento de Sistemas
+                no CEUB, no Distrito Federal, e apaixonado por criar coisas para a web. Aprendo
+                construindo: páginas responsivas e experiências digitais que
+                combinam estética com funcionalidade.
+              </p>
+              <p class="text-secondary lh-lg mt-2">
+                Atualmente foco em HTML, CSS, Bootstrap e JavaScript, e também
+                estudo Python, banco de dados (SQL) e programação com C#. Cada projeto
+                daqui é um conceito aprendido em sala colocado em prática.
+              </p>
+
+              <div class="row g-3 mt-2">
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">3</div>
+                    <small class="text-secondary">Projetos</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">9</div>
+                    <small class="text-secondary">Tecnologias</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">2026</div>
+                    <small class="text-secondary">Início em Web</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+       PROJETOS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="projetos">
+      <div class="container py-4">
+        <h2 class="titulo-secao fw-bold text-white">Projetos</h2>
+
+        <div class="row g-4">
+          <!-- Início do Card: Filme -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div
+              class="card card-dark card-hover h-100 border-0 rounded-4 overflow-hidden"
+            >
+              <div class="card-topo">
+                <i class="bi bi-film"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 · Aula</small>
+                <h5 class="card-title text-white mb-0">Página do Meu Filme</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Uma página sobre o meu filme favorito, criada em sala para praticar a estrutura em HTML5, o visual em CSS e pequenas interações com JavaScript.</p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML5</span>
+                  <span class="badge text-bg-primary">CSS</span>
+                  <span class="badge text-bg-primary">JS</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-3 pb-3 pt-2">
+                <a
+                  href="https://github.com/fernandodx/dev-web-2026/tree/main/pedrowallans/Atividades/FilmeFavorito"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-bold"
+                  aria-label="Ver código do filme no GitHub"
+                >
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Fim do Card -->
+
+          <!-- Início do Card: Série -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div
+              class="card card-dark card-hover h-100 border-0 rounded-4 overflow-hidden"
+            >
+              <div class="card-topo">
+                <i class="bi bi-tv"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 · Aula</small>
+                <h5 class="card-title text-white mb-0">Página da Minha Série</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Uma página sobre a minha série favorita, montada com o grid e os componentes do Bootstrap para se adaptar bem a celular, tablet e computador.</p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML5</span>
+                  <span class="badge text-bg-primary">CSS</span>
+                  <span class="badge text-bg-primary">Bootstrap</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-3 pb-3 pt-2">
+                <a
+                  href="https://github.com/fernandodx/dev-web-2026/tree/main/pedrowallans/Atividades/Serie-Favorita"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-bold"
+                  aria-label="Ver código da série no GitHub"
+                >
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Fim do Card -->
+
+          <!-- Início do Card: Projeto pessoal -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div
+              class="card card-dark card-hover h-100 border-0 rounded-4 overflow-hidden"
+            >
+              <div class="card-topo">
+                <i class="bi bi-person-badge"></i>
+              </div>
+              <div class="card-body d-flex flex-column gap-2">
+                <small class="text-primary fw-bold text-uppercase">2026 · Pessoal</small>
+                <h5 class="card-title text-white mb-0">Portfólio Pessoal</h5>
+                <p class="card-text text-secondary small flex-grow-1">
+                  Este site: um portfólio responsivo com formulário validado em JavaScript, contato por WhatsApp ou e-mail e publicação no GitHub Pages.</p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">Bootstrap</span>
+                  <span class="badge text-bg-primary">JS</span>
+                  <span class="badge text-bg-primary">GitHub Pages</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-3 pb-3 pt-2">
+                <a
+                  href="https://pedrowallans.github.io/dev-web-2026/pedrowallans/Projeto%20Final/"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-outline-primary btn-sm rounded-pill px-3 fw-bold"
+                  aria-label="Abrir o portfólio publicado"
+                >
+                  <i class="bi bi-box-arrow-up-right me-1"></i>Abrir site
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Fim do Card -->
+        </div>
+
+        <div class="text-center mt-5">
+          <a
+            href="https://github.com/pedrowallans"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold"
+          >
+            <i class="bi bi-github me-2"></i>Ver mais no GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="skills">
+      <div class="container py-4">
+        <h2 class="titulo-secao fw-bold text-white fs-3">
+          Tecnologias & Skills
+        </h2>
+
+        <div class="row g-3 justify-content-center">
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🌐</div>
+              <div class="fw-semibold text-white small">HTML5</div>
+              <div class="text-secondary small">Semântico</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="HTML5" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🎨</div>
+              <div class="fw-semibold text-white small">CSS3</div>
+              <div class="text-secondary small">Flexbox & Grid</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="CSS3" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">📐</div>
+              <div class="fw-semibold text-white small">Bootstrap</div>
+              <div class="text-secondary small">Grid & Componentes</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="Bootstrap" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">⚡</div>
+              <div class="fw-semibold text-white small">JavaScript</div>
+              <div class="text-secondary small">DOM & Eventos</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="JavaScript" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🔷</div>
+              <div class="fw-semibold text-white small">Figma</div>
+              <div class="text-secondary small">Prototipagem</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="Figma" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🐙</div>
+              <div class="fw-semibold text-white small">Git & GitHub</div>
+              <div class="text-secondary small">Controle de Versão</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="Git e GitHub" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🐍</div>
+              <div class="fw-semibold text-white small">Python</div>
+              <div class="text-secondary small">Lógica & Scripts</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="Python" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🗄️</div>
+              <div class="fw-semibold text-white small">SQL</div>
+              <div class="text-secondary small">Banco de Dados</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="SQL" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🟣</div>
+              <div class="fw-semibold text-white small">C#</div>
+              <div class="text-secondary small">Web API</div>
+              <div class="progress progress-skill mt-2" role="progressbar" aria-label="C#" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar bg-primary" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+       FORMULÁRIO DE CONTATO
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="contato">
+      <div class="container py-4">
+        <h2 class="titulo-secao fw-bold text-white fs-3">Vamos Conversar?</h2>
+
+        <!-- Alert Bootstrap — aparece via JS quando há erros -->
+        <div
+          id="alerta-erro"
+          class="alert alert-danger d-flex align-items-center gap-2 d-none"
+          role="alert"
+        >
+          <i class="bi bi-exclamation-triangle-fill"></i>
+          <span>Revise os campos destacados antes de enviar.</span>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <form id="form-contato" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label
+                    for="campo-nome"
+                    class="form-label text-secondary fw-semibold"
+                    >Nome *</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="campo-nome"
+                    placeholder="Seu nome"
+                    autocomplete="name"
+                  />
+                  <div class="text-danger small d-none mt-1" id="erro-nome">
+                    <i class="bi bi-x-circle"></i> Informe seu nome.
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label
+                    for="campo-email"
+                    class="form-label text-secondary fw-semibold"
+                    >E-mail *</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="campo-email"
+                    placeholder="seuemail@exemplo.com"
+                    autocomplete="email"
+                  />
+                  <div class="text-danger small d-none mt-1" id="erro-email">
+                    <i class="bi bi-x-circle"></i> Informe um e-mail válido.
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label
+                    for="campo-assunto"
+                    class="form-label text-secondary fw-semibold"
+                    >Assunto *</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="campo-assunto"
+                    placeholder="Do que se trata?"
+                  />
+                  <div class="text-danger small d-none mt-1" id="erro-assunto">
+                    <i class="bi bi-x-circle"></i> Informe o assunto.
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label
+                    for="campo-mensagem"
+                    class="form-label text-secondary fw-semibold"
+                    >Mensagem *</label
+                  >
+                  <textarea
+                    class="form-control"
+                    id="campo-mensagem"
+                    rows="5"
+                    placeholder="Escreva sua mensagem..."
+                  ></textarea>
+                  <div class="text-danger small d-none mt-1" id="erro-mensagem">
+                    <i class="bi bi-x-circle"></i> Escreva sua mensagem (mínimo
+                    10 caracteres).
+                  </div>
+                </div>
+
+                <div class="col-12 text-center">
+                  <button
+                    type="button"
+                    id="btn-whatsapp"
+                    class="btn btn-primary rounded-pill px-4 py-2 fw-bold me-2 mb-2"
+                  >
+                    <i class="bi bi-whatsapp me-2"></i>Enviar pelo WhatsApp
+                  </button>
+                  <button
+                    type="button"
+                    id="btn-email"
+                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold mb-2"
+                  >
+                    <i class="bi bi-envelope-fill me-2"></i>Enviar por E-mail
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+    <footer class="footer-portfolio py-5 border-top">
+      <div class="container">
+        <div
+          class="row align-items-center justify-content-between g-4 text-center text-md-start"
+        >
+          <div class="col-12 col-md-auto">
+            <span class="fs-5 fw-bold text-primary">&lt;PedroWallans /&gt;</span>
+            <p class="text-secondary small mt-1 mb-0">
+              Desenvolvedor Front-End em formação
+            </p>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <ul
+              class="list-unstyled d-flex flex-wrap justify-content-center gap-4 mb-0"
+            >
+              <li><a href="#inicio" class="text-secondary small">Início</a></li>
+              <li><a href="#sobre" class="text-secondary small">Sobre</a></li>
+              <li>
+                <a href="#projetos" class="text-secondary small">Projetos</a>
+              </li>
+              <li><a href="#skills" class="text-secondary small">Skills</a></li>
+              <li>
+                <a href="#contato" class="text-secondary small">Contato</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <div class="d-flex justify-content-center gap-3">
+              <a
+                href="https://github.com/pedrowallans"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                aria-label="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/pedrowallans/"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                aria-label="LinkedIn"
+              >
+                <i class="bi bi-linkedin fs-5"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/pwfex/"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                aria-label="Instagram"
+              >
+                <i class="bi bi-instagram fs-5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+        <p class="text-center text-secondary small mb-0">
+          © 2026 Pedro Wallans. Todos os direitos reservados. Desenvolvido com
+          HTML, CSS, Bootstrap & JavaScript.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,34 +1,46 @@
-Páginas web desenvolvidas com foco em boas práticas de estruturação e estilização, apresentando informações detalhadas sobre o filme e série da minha escolha
+💻 Portfólio Pessoal — Ana Luíza Nunes Krohn
 
-## Tecnologias e Recursos Utilizados
+Página de portfólio pessoal desenvolvida para apresentar minha trajetória acadêmica em Análise e Desenvolvimento de Sistemas, experiência na área de Segurança da Informação e projetos de desenvolvimento web.
 
-- **HTML5 Semântico:** Utilização de tags estruturais apropriadas (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) para melhor acessibilidade e SEO.
-- **CSS3 Modular:** Estilização separada em um arquivo dedicado (`estilo.css`).
-- **Variáveis CSS (`:root`):** Centralização de cores, tipografia e espaçamentos para facilitar a manutenção do design.
-- **Layout Flexível:** Organização de elementos construída com **Flexbox** e/ou **Grid**.
+🚀 Tecnologias Utilizadas
 
-## Conteúdo da Página
+HTML5: Estruturação semântica das seções da página.
 
-- Título do filme
-- Sinopse oficial
-- Elenco principal
-- Diretor
-- Imagem de capa (pôster)
+CSS3: Estilização customizada com variáveis de cores (:root), tema escuro (dark mode), ajustes de tipografia e responsividade.
 
-# Projeto Web: Página de Série
+Bootstrap 5.3: Sistema de grid responsivo, navbar fixa colapsável, cards, badges, barras de progresso e utilitários de espaçamento/alinhamento.
 
-Página web dedicada a série que escolhi desenvolvida com foco em boas práticas de estruturação e estilização modular.
+Bootstrap Icons: Ícones vetoriais integrados à paleta de cores do projeto.
 
-## Tecnologias e Recursos
+JavaScript: Validação do formulário de contato e integração para envio de mensagens via WhatsApp e E-mail.
 
-- **HTML5 Semântico:** Estrutura completa utilizando tags como `<header>`, `<main>`, `<section>`, `<article>` e `<footer>`.
-- **CSS3 Personalizado:** Estilização isolada em um arquivo dedicado (`estilo.css`).
-- **Variáveis CSS (`:root`):** Padronização de cores, tipografia e espaçamentos no escopo global.
-- **Layout Responsivo:** Organização de elementos construída com **Flexbox** e/ou **Grid**.
+🎨 O que foi desenvolvido e personalizado
 
-## Estrutura do Repositório
+Identidade Visual (Tema Dark): Criação de uma paleta personalizada em tons terrosos escuros (#130a07, #090504, #271c18) combinados com destaque em rosé/dourado (#cda494) e rosa (#ff6584).
 
-```text
-├── index.html
-├── estilo.css
-└── [imagem de capa da série]
+Navegação Fixa (Navbar): Menu superior responsivo com links de rolagem suave (scroll-behavior: smooth) para cada seção e comportamento de :hover ajustado para manter a identidade visual.
+
+Seção Hero (Apresentação): Destaque com saudação em badge personalizada, título principal, breve resumo profissional, links para redes sociais (GitHub e Instagram), botões de ação rápida e foto de perfil circular com borda estilizada.
+
+Seção Sobre Mim: Card centralizado apresentando a formação e atuação em Segurança (endpoints, firewalls e redes) e Desenvolvimento, acompanhado de indicadores numéricos (Projetos, Tecnologias e Ano Dev).
+
+Vitrine de Projetos: Cards responsivos exibindo projetos acadêmicos e práticos com ano, descrição e tags das tecnologias utilizadas.
+
+Tecnologias & Skills: Grade de habilidades técnicas com barras de progresso representando o nível de domínio em HTML5, CSS3, Bootstrap, JavaScript, Figma e Git/GitHub.
+
+Formulário de Contato Interativo: Campos validados com alertas visuais de erro e opções de envio direto via WhatsApp ou E-mail.
+
+📁 Estrutura de Arquivos
+
+├── index.html      # Estrutura principal da página e componentes Bootstrap
+├── estilo.css      # Variáveis de tema, sobrescritas e estilos customizados
+├── script.js       # Lógica de validação e envio do formulário de contato
+└── assets/
+    └── img/        # Imagens utilizadas no portfólio
+
+
+📬 Contato
+
+GitHub: github.com/anakrohn
+
+Instagram: @anakrhn

@@ -1,0 +1,243 @@
+/* ══════════════════════════════════════════════════════════════════
+   PORTFÓLIO PESSOAL — estilo.css
+   Só o que o Bootstrap não consegue fazer sozinho.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ─── VARIÁVEIS DE COR (tema dark estilo GTA 6: rosa neon + roxo) ─ */
+:root {
+  --cor-primaria:   #ff4fa3;
+  --cor-secundaria: #8b5cf6;
+  --cor-erro:       #ff5c5c;
+  --cor-sobre-primaria: #2a0a1f; /* texto escuro para ficar legível sobre o rosa */
+
+  --fundo:           #0d0618;
+  --superficie:      #150b26;
+  --superficie-alta: #1f1238;
+  --borda:           #35205c;
+
+  --texto:       #f5eaff;
+  --texto-suave: #b09ccf;
+
+  /* Faz os utilitários do Bootstrap (text-primary, bg-primary, badge,
+     progress-bar, text-secondary...) usarem a NOSSA paleta. */
+  --bs-primary:       #ff4fa3;
+  --bs-primary-rgb:   255, 79, 163;
+  --bs-secondary:     #b09ccf;
+  --bs-secondary-rgb: 176, 156, 207;
+  --bs-body-bg:       #0d0618;
+  --bs-body-color:    #f5eaff;
+  --bs-border-color:  #35205c;
+}
+
+/* ─── BASE ──────────────────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* Compensa a navbar fixa quando clica num link de âncora */
+section[id] { scroll-margin-top: 64px; }
+
+/* ─── CLASSES DE FUNDO ──────────────────────────────────────────── */
+.bg-fundo      { background-color: var(--fundo) !important; }
+.bg-superficie { background-color: var(--superficie) !important; }
+
+/* ─── BOTÕES (o Bootstrap usa valores fixos, então sobrescrevemos) ─ */
+.btn-primary {
+  --bs-btn-color: var(--cor-sobre-primaria);
+  --bs-btn-bg: var(--cor-primaria);
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-hover-color: var(--cor-sobre-primaria);
+  --bs-btn-hover-bg: #ff7ab8;
+  --bs-btn-hover-border-color: #ff7ab8;
+  --bs-btn-active-color: var(--cor-sobre-primaria);
+  --bs-btn-active-bg: #ffa3cf;
+  --bs-btn-active-border-color: #ffa3cf;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--cor-primaria);
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-hover-color: var(--cor-sobre-primaria);
+  --bs-btn-hover-bg: var(--cor-primaria);
+  --bs-btn-hover-border-color: var(--cor-primaria);
+  --bs-btn-active-color: var(--cor-sobre-primaria);
+  --bs-btn-active-bg: #ff7ab8;
+  --bs-btn-active-border-color: #ff7ab8;
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--texto-suave);
+  --bs-btn-border-color: var(--borda);
+  --bs-btn-hover-color: var(--cor-primaria);
+  --bs-btn-hover-bg: var(--superficie-alta);
+  --bs-btn-hover-border-color: var(--cor-primaria);
+  --bs-btn-active-color: var(--cor-primaria);
+  --bs-btn-active-bg: var(--superficie-alta);
+  --bs-btn-active-border-color: var(--cor-primaria);
+}
+
+/* Badge primário com texto escuro (branco sobre o rosa fica ruim) */
+.text-bg-primary { color: var(--cor-sobre-primaria) !important; }
+
+/* ─── CARDS REUTILIZÁVEIS ───────────────────────────────────────── */
+/* Card principal (projetos / sobre) */
+.card-dark {
+  background-color: var(--superficie-alta);
+}
+
+/* Card de estatística (Sobre Mim) */
+.card-stat {
+  background-color: var(--fundo);
+  border-color: var(--borda) !important;
+}
+
+/* Card de skill */
+.card-skill {
+  background-color: var(--superficie-alta);
+}
+
+/* Efeito de elevação ao passar o mouse */
+.card-hover {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .45);
+}
+
+/* Footer do card de projeto */
+.card-footer-dark {
+  background-color: transparent;
+  border-color: var(--borda);
+}
+
+/* Barra de progresso das skills */
+.progress-skill {
+  height: 5px;
+  background-color: var(--borda);
+}
+
+/* ─── NAVBAR ────────────────────────────────────────────────────── */
+.navbar-portfolio {
+  background-color: rgba(13, 6, 24, 0.92) !important;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--borda);
+}
+
+.navbar-portfolio .navbar-brand { color: var(--cor-primaria); }
+
+.navbar-portfolio .nav-link {
+  color: var(--texto-suave);
+  transition: color .15s ease;
+}
+
+.navbar-portfolio .nav-link:hover,
+.navbar-portfolio .nav-link.active {
+  color: var(--cor-primaria);
+}
+
+/* ─── HERO ──────────────────────────────────────────────────────── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+  background:
+    radial-gradient(ellipse at 85% 20%, rgba(139, 92, 246, .28), transparent 55%),
+    radial-gradient(ellipse at 10% 90%, rgba(255, 79, 163, .18), transparent 50%);
+}
+
+.foto-perfil {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--cor-primaria);
+  box-shadow: 0 0 0 8px rgba(255, 79, 163, .15);
+}
+
+.hero-nome {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+@media (min-width: 992px) {
+  .foto-perfil { width: 340px; height: 340px; }
+  .hero        { padding-top: 88px; }
+}
+
+@media (max-width: 575px) {
+  .hero-nome { font-size: 2.5rem; }
+}
+
+/* ─── TÍTULO DE SEÇÃO (linha colorida embaixo) ──────────────────── */
+.titulo-secao {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  margin-bottom: 2rem;
+}
+
+.titulo-secao::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 48px; height: 4px;
+  background: linear-gradient(90deg, var(--cor-primaria), var(--cor-secundaria));
+  border-radius: 99px;
+}
+
+/* ─── TOPO DO CARD DE PROJETO ───────────────────────────────────── */
+.card-topo {
+  height: 160px;
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: rgba(42, 10, 31, 0.7);
+}
+
+/* ─── FORMULÁRIO (tema dark) ────────────────────────────────────── */
+.form-control {
+  background-color: var(--superficie-alta);
+  border-color: var(--borda);
+  color: var(--texto);
+}
+
+.form-control::placeholder { color: var(--texto-suave); opacity: .7; }
+
+.form-control:focus {
+  background-color: var(--superficie-alta);
+  color: var(--texto);
+  border-color: var(--cor-primaria);
+  box-shadow: 0 0 0 .2rem rgba(255, 79, 163, .25);
+}
+
+/* ─── CAMPO INVÁLIDO ────────────────────────────────────────────── */
+.campo-invalido {
+  border-color: var(--cor-erro) !important;
+  box-shadow: 0 0 0 .2rem rgba(255, 92, 92, .25) !important;
+}
+
+/* ─── FOOTER ────────────────────────────────────────────────────── */
+.footer-portfolio {
+  background-color: var(--superficie);
+  border-color: var(--borda) !important;
+}
+
+.footer-portfolio hr { border-color: var(--borda); opacity: 1; }
+
+/* ─── TEXTO COM GRADIENTE (rosa → roxo, estilo GTA 6) ───────────── */
+.texto-gta {
+  background: linear-gradient(90deg, var(--cor-primaria), var(--cor-secundaria));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
