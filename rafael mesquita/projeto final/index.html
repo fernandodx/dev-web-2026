@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portfólio — Rafael Teixeira Mesquita</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+    <!-- Nosso CSS customizado (sempre DEPOIS do Bootstrap) -->
+    <link rel="stylesheet" href="estilo.css"/>
+  </head>
+  <body>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+    <nav class="navbar navbar-expand-lg navbar-portfolio fixed-top">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold fs-5 text-primary" href="#inicio">
+          &lt;Rafael.dev /&gt;
+        </a>
+
+        <!-- Botão hamburguer — aparece só no mobile -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
+          <i class="bi bi-list text-white fs-4"></i>
+        </button>
+
+        <!-- Links — colapsam no mobile -->
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item"><a class="nav-link active text-primary" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#projetos">Projetos</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       HERO — APRESENTAÇÃO
+  ══════════════════════════════════════════════════════ -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <!-- Coluna de texto -->
+          <div class="col-12 col-lg-7 order-2 order-lg-1">
+
+            <!-- Badge de saudação -->
+            <span class="badge rounded-pill text-bg-primary mb-3 fs-6 fw-normal px-3 py-2">
+              🚀 Bem-vindo ao meu portfólio!
+            </span>
+
+            <h1 class="hero-nome text-white mt-2">
+              Olá, eu sou<br>
+              <span class="text-primary">Rafael Teixeira Mesquita</span>
+            </h1>
+
+            <p class="lead text-secondary mt-3">
+              Cursando Análise e Desenvolvimento de Sistemas no CEUB, com foco em
+              desenvolvimento web. Aprendo na prática criando sites responsivos,
+              organizados e fáceis de usar.
+            </p>
+
+            <!-- Redes sociais -->
+            <div class="d-flex gap-3 mt-4">
+              <a
+                href="https://github.com/rafaelteixeira-rgb"
+                target="_blank"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="https://instagram.com/rafael.mesquita"
+                target="_blank"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="Instagram"
+              >
+                <i class="bi bi-instagram fs-5"></i>
+              </a>
+              <a
+                href="mailto:rafaeltm2007@gmail.com"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="E-mail"
+              >
+                <i class="bi bi-envelope-fill fs-5"></i>
+              </a>
+            </div>
+
+            <!-- Botões de ação -->
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#projetos" class="btn btn-primary rounded-pill px-4 py-2 fw-bold">
+                <i class="bi bi-grid-1x2-fill me-2"></i>Ver Projetos
+              </a>
+              <a href="#contato" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold">
+                <i class="bi bi-chat-dots-fill me-2"></i>Falar Comigo
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Coluna da foto -->
+          <div class="col-12 col-lg-5 order-1 order-lg-2 text-center">
+            <!-- Coloque sua foto quadrada em assets/img/user.jpg -->
+            <img
+              src="assets/img/user.jpg"
+              alt="Foto de perfil de Rafael Teixeira Mesquita"
+              class="foto-perfil mx-auto"
+            />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       SOBRE MIM
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="sobre">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Sobre Mim</h2>
+
+        <div class="row g-4 align-items-start">
+
+          <!-- Foto -->
+          <div class="col-12 col-md-5">
+            <img
+              src="assets/img/user.jpg"
+              alt="Rafael Teixeira Mesquita"
+              class="img-fluid rounded-4 w-100"
+            />
+          </div>
+
+          <!-- Card de texto + stats -->
+          <div class="col-12 col-md-7">
+            <div class="card card-dark border-0 rounded-4 p-4">
+              <h3 class="fw-bold text-white mb-3">Um pouco sobre mim</h3>
+
+              <p class="text-secondary lh-lg">
+                Oi! Eu sou o Rafael Teixeira Mesquita, estudante de Análise e
+                Desenvolvimento de Sistemas no CEUB e ex-aluno do Colégio Militar
+                Dom Pedro II. Gosto de tecnologia porque dá para criar algo do zero.
+              </p>
+              <p class="text-secondary lh-lg mt-2">
+                Hoje estudo HTML, CSS, Bootstrap e JavaScript, já fiz cursos básicos
+                de Java e Python e faço curso de inglês. Meu objetivo é trabalhar
+                com desenvolvimento de software.
+              </p>
+
+              <div class="row g-3 mt-2">
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">4</div>
+                    <small class="text-secondary">Projetos</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">4</div>
+                    <small class="text-secondary">Tecnologias</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">ADS</div>
+                    <small class="text-secondary">CEUB</small>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       PROJETOS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="projetos">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Projetos</h2>
+
+        <div class="row g-4">
+
+          <!-- Projeto 1: Filme (feito em sala) -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card card-dark h-100 border-0 rounded-4 overflow-hidden">
+              <div class="card-topo"><i class="bi bi-camera-reels"></i></div>
+              <div class="card-body">
+                <h3 class="h5 fw-bold text-white">Site de Filme</h3>
+                <p class="text-secondary small">
+                  Trabalho de sala: página de apresentação de um filme, feita com HTML, CSS e Bootstrap.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <span class="badge text-bg-primary">CSS</span>
+                  <span class="badge text-bg-primary">Bootstrap</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark">
+                <a href="https://github.com/rafaelteixeira-rgb/projeto-filme" target="_blank" class="text-primary small fw-bold">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projeto 2: Série (feito em sala) -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card card-dark h-100 border-0 rounded-4 overflow-hidden">
+              <div class="card-topo"><i class="bi bi-collection-play"></i></div>
+              <div class="card-body">
+                <h3 class="h5 fw-bold text-white">Site de Série</h3>
+                <p class="text-secondary small">
+                  Trabalho de sala: página de apresentação de uma série, feita com HTML, CSS e Bootstrap.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <span class="badge text-bg-primary">CSS</span>
+                  <span class="badge text-bg-primary">Bootstrap</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark">
+                <a href="https://github.com/rafaelteixeira-rgb/projeto-serie" target="_blank" class="text-primary small fw-bold">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projeto 3: To-do (feito em sala) -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card card-dark h-100 border-0 rounded-4 overflow-hidden">
+              <div class="card-topo"><i class="bi bi-list-check"></i></div>
+              <div class="card-body">
+                <h3 class="h5 fw-bold text-white">App de Tarefas (To-do)</h3>
+                <p class="text-secondary small">
+                  Trabalho de sala: lista para adicionar, concluir e remover tarefas usando JavaScript.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <span class="badge text-bg-primary">CSS</span>
+                  <span class="badge text-bg-primary">JavaScript</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark">
+                <a href="https://github.com/rafaelteixeira-rgb/projeto-todo" target="_blank" class="text-primary small fw-bold">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projeto 4: Pessoal (troque pelo seu projeto real) -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card card-dark h-100 border-0 rounded-4 overflow-hidden">
+              <div class="card-topo"><i class="bi bi-laptop"></i></div>
+              <div class="card-body">
+                <h3 class="h5 fw-bold text-white">Portfólio Pessoal</h3>
+                <p class="text-secondary small">
+                  Este site: portfólio responsivo com formulário validado e envio de mensagem por WhatsApp e e-mail.
+                </p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="badge text-bg-primary">HTML</span>
+                  <span class="badge text-bg-primary">CSS</span>
+                  <span class="badge text-bg-primary">Bootstrap</span>
+                  <span class="badge text-bg-primary">JavaScript</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark">
+                <a href="https://github.com/rafaelteixeira-rgb/portfolio" target="_blank" class="text-primary small fw-bold">
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="skills">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Minhas Habilidades</h2>
+
+        <div class="row g-3">
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3">
+              <div class="fs-2 mb-2">🧱</div>
+              <div class="fw-semibold text-white small">HTML5</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Estrutura da página</div>
+              <div class="progress progress-dark mt-2">
+                <div class="progress-bar bg-primary" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3">
+              <div class="fs-2 mb-2">✨</div>
+              <div class="fw-semibold text-white small">CSS3</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Layout e estilo</div>
+              <div class="progress progress-dark mt-2">
+                <div class="progress-bar bg-primary" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3">
+              <div class="fs-2 mb-2">📐</div>
+              <div class="fw-semibold text-white small">Bootstrap</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Layout responsivo</div>
+              <div class="progress progress-dark mt-2">
+                <div class="progress-bar bg-primary" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3">
+              <div class="fs-2 mb-2">⚡</div>
+              <div class="fw-semibold text-white small">JavaScript</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Interação e DOM</div>
+              <div class="progress progress-dark mt-2">
+                <div class="progress-bar bg-primary" style="width: 65%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3">
+              <div class="fs-2 mb-2">☕</div>
+              <div class="fw-semibold text-white small">Java</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Básico</div>
+              <div class="progress progress-dark mt-2">
+                <div class="progress-bar bg-primary" style="width: 40%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="card card-skill text-center border-0 rounded-3 p-3">
+              <div class="fs-2 mb-2">🐍</div>
+              <div class="fw-semibold text-white small">Python</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Básico</div>
+              <div class="progress progress-dark mt-2">
+                <div class="progress-bar bg-primary" style="width: 40%"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       FORMULÁRIO DE CONTATO
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="contato">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Entre em Contato</h2>
+
+        <!-- Alert Bootstrap — aparece via JS quando há erros -->
+        <div id="alerta-erro" class="alert alert-danger d-flex align-items-center gap-2 d-none" role="alert">
+          <i class="bi bi-exclamation-triangle-fill"></i>
+          <span>Revise os campos destacados antes de enviar.</span>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <form id="form-contato" novalidate>
+              <div class="row g-3">
+
+                <div class="col-12 col-md-6">
+                  <label for="campo-nome" class="form-label text-secondary fw-semibold">Nome *</label>
+                  <input type="text" class="form-control" id="campo-nome" placeholder="Digite seu nome"/>
+                  <div class="text-danger small d-none mt-1" id="erro-nome">
+                    <i class="bi bi-x-circle"></i> Informe seu nome.
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="campo-email" class="form-label text-secondary fw-semibold">E-mail *</label>
+                  <input type="email" class="form-control" id="campo-email" placeholder="seuemail@exemplo.com"/>
+                  <div class="text-danger small d-none mt-1" id="erro-email">
+                    <i class="bi bi-x-circle"></i> Informe um e-mail válido (precisa conter @).
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-assunto" class="form-label text-secondary fw-semibold">Assunto *</label>
+                  <input type="text" class="form-control" id="campo-assunto" placeholder="Sobre o que você quer falar?"/>
+                  <div class="text-danger small d-none mt-1" id="erro-assunto">
+                    <i class="bi bi-x-circle"></i> Informe o assunto.
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-mensagem" class="form-label text-secondary fw-semibold">Mensagem *</label>
+                  <textarea class="form-control" id="campo-mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                  <div class="text-danger small d-none mt-1" id="erro-mensagem">
+                    <i class="bi bi-x-circle"></i> Escreva sua mensagem (mínimo 10 caracteres).
+                  </div>
+                </div>
+
+                <div class="col-12 text-center">
+                  <button
+                    type="button"
+                    id="btn-whatsapp"
+                    class="btn btn-primary rounded-pill px-4 py-2 fw-bold me-2 mb-2"
+                  >
+                    <i class="bi bi-whatsapp me-2"></i>Enviar pelo WhatsApp
+                  </button>
+                  <button
+                    type="button"
+                    id="btn-email"
+                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold mb-2"
+                  >
+                    <i class="bi bi-envelope-fill me-2"></i>Enviar por E-mail
+                  </button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+    <footer class="py-5 border-top bg-superficie" style="border-color: var(--borda) !important;">
+      <div class="container">
+        <div class="row align-items-center justify-content-between g-4 text-center text-md-start">
+
+          <div class="col-12 col-md-auto">
+            <span class="fs-5 fw-bold text-primary">&lt;Rafael.dev /&gt;</span>
+            <p class="text-secondary small mt-1 mb-0">Estudante de ADS no CEUB</p>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-4 mb-0">
+              <li><a href="#inicio" class="text-secondary small">Início</a></li>
+              <li><a href="#sobre" class="text-secondary small">Sobre</a></li>
+              <li><a href="#projetos" class="text-secondary small">Projetos</a></li>
+              <li><a href="#skills" class="text-secondary small">Skills</a></li>
+              <li><a href="#contato" class="text-secondary small">Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <div class="d-flex justify-content-center gap-3">
+              <a
+                href="https://github.com/rafaelteixeira-rgb"
+                target="_blank"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="https://instagram.com/rafael.mesquita"
+                target="_blank"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="Instagram"
+              >
+                <i class="bi bi-instagram fs-5"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <hr style="border-color: var(--borda);">
+        <p class="text-center text-secondary small mb-0">
+          © 2026 Rafael Teixeira Mesquita. Feito com <i class="bi bi-heart-fill text-danger mx-1"></i> usando HTML, CSS, Bootstrap e JS.
+        </p>
+      </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
