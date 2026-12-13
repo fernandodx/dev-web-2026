@@ -1,0 +1,243 @@
+/* ══════════════════════════════════════════════════════════════════
+   PORTFÓLIO PESSOAL — estilo.css
+   Tema dark em vermelho escuro + sobrescritas do Bootstrap 5.
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ─── VARIÁVEIS DE COR (tema dark vermelho escuro) ──────────────── */
+:root {
+  --cor-primaria:       #b91c1c;
+  --cor-primaria-hover: #991b1b;
+  --cor-destaque:       #ef4444;
+  --cor-secundaria:     #7f1d1d;
+
+  --fundo:              #0c0809;
+  --superficie:         #160e10;
+  --superficie-alta:    #211417;
+  --borda:              #3d1d24;
+
+  --texto:              #f4ecee;
+  --texto-suave:        #b8a3a8;
+
+  /* Integração com variáveis do Bootstrap 5 */
+  --bs-primary:         #ef4444;
+  --bs-primary-rgb:     239, 68, 68;
+  --bs-secondary:       #b8a3a8;
+  --bs-secondary-rgb:   184, 163, 168;
+}
+
+/* ─── BASE ──────────────────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ─── SOBRESCRITA DE COMPONENTES BOOTSTRAP (VERMELHO ESCURO) ────── */
+.btn-primary {
+  --bs-btn-bg: var(--cor-primaria);
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-color: #ffffff;
+  --bs-btn-hover-bg: var(--cor-primaria-hover);
+  --bs-btn-hover-border-color: var(--cor-primaria-hover);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-active-bg: var(--cor-secundaria);
+  --bs-btn-active-border-color: var(--cor-secundaria);
+  --bs-btn-focus-shadow-rgb: 185, 28, 28;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #f87171;
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-hover-bg: var(--cor-primaria);
+  --bs-btn-hover-border-color: var(--cor-primaria);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-active-bg: var(--cor-primaria-hover);
+  --bs-btn-active-border-color: var(--cor-primaria-hover);
+  --bs-btn-focus-shadow-rgb: 185, 28, 28;
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--texto-suave);
+  --bs-btn-border-color: var(--borda);
+  --bs-btn-hover-bg: var(--cor-primaria);
+  --bs-btn-hover-border-color: var(--cor-primaria);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-active-bg: var(--cor-primaria-hover);
+  --bs-btn-active-border-color: var(--cor-primaria-hover);
+}
+
+.text-bg-primary {
+  background-color: var(--cor-secundaria) !important;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #ffe4e6 !important;
+}
+
+.bg-primary {
+  background-color: var(--cor-primaria) !important;
+}
+
+/* ─── CLASSES DE FUNDO ──────────────────────────────────────────── */
+.bg-fundo      { background-color: var(--fundo) !important; }
+.bg-superficie { background-color: var(--superficie) !important; }
+
+/* ─── CARDS REUTILIZÁVEIS ───────────────────────────────────────── */
+.card-dark {
+  background-color: var(--superficie-alta);
+}
+
+.card-stat {
+  background-color: var(--fundo);
+  border-color: var(--borda) !important;
+}
+
+.card-skill {
+  background-color: var(--superficie-alta);
+  border: 1px solid var(--borda) !important;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card-skill:hover {
+  transform: translateY(-3px);
+  border-color: var(--cor-primaria) !important;
+}
+
+.card-projeto {
+  background-color: var(--superficie-alta);
+  border: 1px solid var(--borda) !important;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-projeto:hover {
+  transform: translateY(-5px);
+  border-color: var(--cor-primaria) !important;
+  box-shadow: 0 12px 28px rgba(127, 29, 29, 0.28);
+}
+
+.card-footer-dark {
+  background-color: transparent;
+  border-color: var(--borda) !important;
+}
+
+.badge-categoria {
+  background-color: rgba(185, 28, 28, 0.22);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  font-weight: 500;
+}
+
+.badge-tech {
+  background-color: var(--fundo);
+  color: var(--texto-suave);
+  border: 1px solid var(--borda);
+  font-weight: 500;
+}
+
+/* ─── NAVBAR ────────────────────────────────────────────────────── */
+.navbar-portfolio {
+  background-color: rgba(12, 8, 9, 0.94) !important;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--borda);
+}
+
+.navbar-portfolio .nav-link:hover {
+  color: var(--cor-destaque) !important;
+}
+
+/* ─── HERO & SOBRE ──────────────────────────────────────────────── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.foto-perfil {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  object-position: center 28%;
+  border-radius: 50%;
+  border: 4px solid var(--cor-primaria);
+  box-shadow: 0 0 32px rgba(185, 28, 28, 0.35);
+}
+
+.foto-sobre {
+  max-height: 430px;
+  object-fit: cover;
+  object-position: center 25%;
+  border: 2px solid var(--borda);
+}
+
+.hero-nome {
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+@media (min-width: 992px) {
+  .foto-perfil { width: 340px; height: 340px; }
+  .hero        { padding-top: 88px; }
+}
+
+/* ─── TÍTULO DE SEÇÃO (linha colorida embaixo) ──────────────────── */
+.titulo-secao {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  margin-bottom: 2rem;
+}
+
+.titulo-secao::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 52px; height: 4px;
+  background-color: var(--cor-primaria);
+  border-radius: 99px;
+}
+
+/* ─── TOPO DO CARD DE PROJETO ───────────────────────────────────── */
+.card-topo {
+  height: 180px;
+  background: linear-gradient(135deg, #450a0a, var(--cor-secundaria), var(--cor-primaria));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.25rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.card-topo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+/* ─── FORMULÁRIO DE CONTATO ─────────────────────────────────────── */
+.form-control {
+  background-color: var(--superficie);
+  color: var(--texto);
+  border: 1px solid var(--borda);
+}
+
+.form-control::placeholder {
+  color: var(--texto-suave);
+  opacity: 0.7;
+}
+
+.form-control:focus {
+  background-color: var(--superficie-alta);
+  color: var(--texto);
+  border-color: var(--cor-destaque);
+  box-shadow: 0 0 0 0.25rem rgba(185, 28, 28, 0.25);
+}
+
+.campo-invalido {
+  border-color: var(--cor-destaque) !important;
+  box-shadow: 0 0 0 0.2rem rgba(239, 68, 68, 0.25) !important;
+}

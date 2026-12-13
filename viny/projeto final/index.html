@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta
+      name="description"
+      content="Portfólio pessoal de Vinicyus Eduardo De Souza Mota — Estudante de Análise e Desenvolvimento de Sistemas e Desenvolvedor Front-End."
+    />
+    <title>Portfólio — Vinicyus Eduardo De Souza Mota</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+    <!-- CSS customizado (sempre DEPOIS do Bootstrap) -->
+    <link rel="stylesheet" href="estilo.css"/>
+  </head>
+  <body>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+    <nav class="navbar navbar-expand-lg navbar-portfolio fixed-top">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold fs-5 text-primary" href="#inicio">
+          &lt;VinicyusEduardo /&gt;
+        </a>
+
+        <!-- Botão hamburguer — aparece só no mobile -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
+          <i class="bi bi-list text-white fs-4"></i>
+        </button>
+
+        <!-- Links — colapsam no mobile -->
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item"><a class="nav-link active text-primary" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#projetos">Projetos</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       HERO — APRESENTAÇÃO
+  ══════════════════════════════════════════════════════ -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <!-- Coluna de texto -->
+          <div class="col-12 col-lg-7 order-2 order-lg-1">
+
+            <!-- Badge de saudação -->
+            <span class="badge rounded-pill text-bg-primary mb-3 fs-6 fw-normal px-3 py-2">
+              👋 Olá, mundo!
+            </span>
+
+            <h1 class="hero-nome text-white mt-2">
+              Eu sou<br>
+              <span class="text-primary">Vinicyus Eduardo De Souza Mota</span>
+            </h1>
+
+            <p class="lead text-secondary mt-3">
+              Estudante de Análise e Desenvolvimento de Sistemas apaixonado por tecnologia,
+              desenvolvimento web e UI/UX Design. Transformo ideias em interfaces modernas,
+              responsivas e funcionais.
+            </p>
+
+            <!-- Canais diretos (GitHub e E-mail) -->
+            <div class="d-flex gap-3 mt-4">
+              <a
+                href="https://github.com/VEMota"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="GitHub"
+                aria-label="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="mailto:vinimota@sempreceub.com"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="E-mail"
+                aria-label="E-mail"
+              >
+                <i class="bi bi-envelope-fill fs-5"></i>
+              </a>
+            </div>
+
+            <!-- Botões de ação -->
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#projetos" class="btn btn-primary rounded-pill px-4 py-2 fw-bold">
+                <i class="bi bi-grid-1x2-fill me-2"></i>Ver Projetos
+              </a>
+              <a href="#contato" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold">
+                <i class="bi bi-chat-dots-fill me-2"></i>Falar Comigo
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Coluna da foto -->
+          <div class="col-12 col-lg-5 order-1 order-lg-2 text-center">
+            <img
+              src="assets/img/user.jpg"
+              alt="Foto de perfil de Vinicyus Eduardo De Souza Mota"
+              class="foto-perfil mx-auto"
+            />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       SOBRE MIM
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="sobre">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Sobre Mim</h2>
+
+        <div class="row g-4 align-items-center">
+
+          <!-- Foto -->
+          <div class="col-12 col-md-5">
+            <img
+              src="assets/img/user.jpg"
+              alt="Vinicyus Eduardo De Souza Mota"
+              class="img-fluid rounded-4 w-100 foto-sobre"
+            />
+          </div>
+
+          <!-- Card de texto + stats -->
+          <div class="col-12 col-md-7">
+            <div class="card card-dark border-0 rounded-4 p-4">
+              <h3 class="fw-bold text-white mb-3">Estudante de ADS &amp; Desenvolvedor Front-End</h3>
+
+              <p class="text-secondary lh-lg">
+                Olá! Sou <strong class="text-white">Vinicyus Eduardo De Souza Mota</strong>,
+                estudante de Análise e Desenvolvimento de Sistemas (ADS) com foco em
+                desenvolvimento web, criação de interfaces responsivas e experiência do usuário.
+              </p>
+              <p class="text-secondary lh-lg mt-2">
+                Nos meus estudos e projetos práticos, trabalho com HTML5, CSS3, Bootstrap e
+                JavaScript puro, além de prototipagem no Figma, modelagem de banco de dados
+                relacional e containerização com Docker para padronização de ambientes.
+              </p>
+
+              <div class="row g-3 mt-2">
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">7+</div>
+                    <small class="text-secondary">Projetos</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">8</div>
+                    <small class="text-secondary">Tecnologias</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="card card-stat text-center border rounded-3 p-3">
+                    <div class="fs-2 fw-bold text-primary">ADS</div>
+                    <small class="text-secondary">Graduação</small>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       PROJETOS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="projetos">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Meus Projetos</h2>
+
+        <div class="row g-4 justify-content-center">
+
+          <!-- Projeto 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-projeto h-100 rounded-4">
+              <div class="card-topo p-0 overflow-hidden">
+                <img
+                  src="assets/img/projeto-filme.jpg"
+                  alt="Capa do projeto App/Página de Filme"
+                  class="card-topo-img"
+                />
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="mb-2">
+                  <span class="badge rounded-pill badge-categoria">Feito em sala</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">App/Página de Filme</h3>
+                <p class="text-secondary small lh-base mb-3">
+                  Aplicação web para catálogo e visualização de filmes desenvolvida com HTML, CSS e JavaScript.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mt-auto">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">JavaScript</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 border-top">
+                <a
+                  href="https://github.com/VEMota/dev-web-2026"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline-primary rounded-pill px-3"
+                >
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Projeto 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-projeto h-100 rounded-4">
+              <div class="card-topo">
+                <i class="bi bi-tv"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="mb-2">
+                  <span class="badge rounded-pill badge-categoria">Feito em sala</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">App/Página de Série</h3>
+                <p class="text-secondary small lh-base mb-3">
+                  Página interativa para listagem e detalhes de séries desenvolvida em sala.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mt-auto">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">Bootstrap</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 border-top">
+                <a
+                  href="https://github.com/VEMota/dev-web-2026"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline-primary rounded-pill px-3"
+                >
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Projeto 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-projeto h-100 rounded-4">
+              <div class="card-topo">
+                <i class="bi bi-check2-square"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="mb-2">
+                  <span class="badge rounded-pill badge-categoria">Feito em sala</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">Lista de Tarefas (To-Do)</h3>
+                <p class="text-secondary small lh-base mb-3">
+                  Aplicação funcional para gerenciamento de tarefas diárias com manipulação do DOM.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mt-auto">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">JavaScript</span>
+                  <span class="badge badge-tech">DOM</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 border-top">
+                <a
+                  href="https://github.com/VEMota/dev-web-2026"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline-primary rounded-pill px-3"
+                >
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Projeto 4 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-projeto h-100 rounded-4">
+              <div class="card-topo">
+                <i class="bi bi-database-fill"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="mb-2">
+                  <span class="badge rounded-pill badge-categoria">Acadêmico / Pessoal</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">Sistema de Banco de Dados I (Mercado)</h3>
+                <p class="text-secondary small lh-base mb-3">
+                  Modelagem e estruturação de banco de dados relacional para controle de estoque,
+                  produtos, vendas e clientes de um supermercado.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mt-auto">
+                  <span class="badge badge-tech">SQL</span>
+                  <span class="badge badge-tech">Modelagem ER</span>
+                  <span class="badge badge-tech">Banco de Dados</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 border-top">
+                <span class="text-secondary small">
+                  <i class="bi bi-diagram-3 me-1"></i>Modelagem Relacional
+                </span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Projeto 5 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-projeto h-100 rounded-4">
+              <div class="card-topo">
+                <i class="bi bi-heart-pulse-fill"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="mb-2">
+                  <span class="badge rounded-pill badge-categoria">UI/UX Design</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">Design de Site de Marcação de Exames (Figma)</h3>
+                <p class="text-secondary small lh-base mb-3">
+                  Protótipo de interface e experiência do usuário desenvolvido no Figma para agendamento
+                  online de exames clínicos, focado em usabilidade.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mt-auto">
+                  <span class="badge badge-tech">Figma</span>
+                  <span class="badge badge-tech">UI Design</span>
+                  <span class="badge badge-tech">UX Design</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 border-top">
+                <span class="text-secondary small">
+                  <i class="bi bi-palette me-1"></i>Protótipo Interativo
+                </span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Projeto 6 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-projeto h-100 rounded-4">
+              <div class="card-topo">
+                <i class="bi bi-box-seam-fill"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="mb-2">
+                  <span class="badge rounded-pill badge-categoria">Acadêmico</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">Trabalho ADS Bootcamp III</h3>
+                <p class="text-secondary small lh-base mb-3">
+                  Projeto de Análise e Desenvolvimento de Sistemas utilizando containerização com Docker
+                  para padronização de ambiente.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mt-auto">
+                  <span class="badge badge-tech">Docker</span>
+                  <span class="badge badge-tech">Containers</span>
+                  <span class="badge badge-tech">ADS</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 border-top">
+                <a
+                  href="https://github.com/VEMota/trabalho-ads-bootcamp-III"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline-primary rounded-pill px-3"
+                >
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Projeto 7 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card card-projeto h-100 rounded-4">
+              <div class="card-topo">
+                <i class="bi bi-collection-fill"></i>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="mb-2">
+                  <span class="badge rounded-pill badge-categoria">Web</span>
+                </div>
+                <h3 class="h5 fw-bold text-white mb-2">PortfolioHub</h3>
+                <p class="text-secondary small lh-base mb-3">
+                  Estrutura web em HTML voltada para organização e exibição de projetos digitais.
+                </p>
+                <div class="d-flex flex-wrap gap-1 mt-auto">
+                  <span class="badge badge-tech">HTML5</span>
+                  <span class="badge badge-tech">CSS3</span>
+                  <span class="badge badge-tech">Web</span>
+                </div>
+              </div>
+              <div class="card-footer card-footer-dark px-4 py-3 border-top">
+                <a
+                  href="https://github.com/VEMota/portfoliohub"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline-primary rounded-pill px-3"
+                >
+                  <i class="bi bi-github me-1"></i>Ver no GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-superficie" id="skills">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Tecnologias &amp; Skills</h2>
+
+        <div class="row g-3">
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🌐</div>
+              <div class="fw-semibold text-white small">HTML5</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Semântico</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🎨</div>
+              <div class="fw-semibold text-white small">CSS3</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Flexbox &amp; Grid</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">📐</div>
+              <div class="fw-semibold text-white small">Bootstrap</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Grid &amp; Componentes</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 78%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">⚡</div>
+              <div class="fw-semibold text-white small">JavaScript</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">DOM &amp; Eventos</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 70%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🔷</div>
+              <div class="fw-semibold text-white small">Figma</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Prototipagem UI/UX</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🐙</div>
+              <div class="fw-semibold text-white small">Git &amp; GitHub</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Controle de Versão</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🗄️</div>
+              <div class="fw-semibold text-white small">Banco de Dados</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">SQL &amp; Modelagem</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 72%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="card card-skill text-center rounded-3 p-3 h-100">
+              <div class="fs-2 mb-2">🐳</div>
+              <div class="fw-semibold text-white small">Docker</div>
+              <div class="text-secondary" style="font-size: 0.75rem;">Containerização</div>
+              <div class="progress mt-2" style="height: 5px; background-color: var(--borda);">
+                <div class="progress-bar bg-primary" style="width: 68%"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       FORMULÁRIO DE CONTATO
+  ══════════════════════════════════════════════════════ -->
+    <section class="py-5 bg-fundo" id="contato">
+      <div class="container py-4">
+
+        <h2 class="titulo-secao fw-bold text-white fs-3">Vamos Conversar?</h2>
+
+        <!-- Alert Bootstrap — aparece via JS quando há erros -->
+        <div id="alerta-erro" class="alert alert-danger d-flex align-items-center gap-2 d-none" role="alert">
+          <i class="bi bi-exclamation-triangle-fill"></i>
+          <span>Revise os campos destacados antes de enviar.</span>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8">
+            <form id="form-contato" novalidate>
+              <div class="row g-3">
+
+                <div class="col-12 col-md-6">
+                  <label for="campo-nome" class="form-label text-secondary fw-semibold">Nome *</label>
+                  <input type="text" class="form-control" id="campo-nome" placeholder="Digite seu nome"/>
+                  <div class="text-danger small d-none mt-1" id="erro-nome">
+                    <i class="bi bi-x-circle"></i> Informe seu nome.
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="campo-email" class="form-label text-secondary fw-semibold">E-mail *</label>
+                  <input type="email" class="form-control" id="campo-email" placeholder="nome@exemplo.com"/>
+                  <div class="text-danger small d-none mt-1" id="erro-email">
+                    <i class="bi bi-x-circle"></i> Informe um e-mail válido.
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-assunto" class="form-label text-secondary fw-semibold">Assunto *</label>
+                  <input type="text" class="form-control" id="campo-assunto" placeholder="Do que se trata?"/>
+                  <div class="text-danger small d-none mt-1" id="erro-assunto">
+                    <i class="bi bi-x-circle"></i> Informe o assunto.
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="campo-mensagem" class="form-label text-secondary fw-semibold">Mensagem *</label>
+                  <textarea class="form-control" id="campo-mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                  <div class="text-danger small d-none mt-1" id="erro-mensagem">
+                    <i class="bi bi-x-circle"></i> Escreva sua mensagem (mínimo 10 caracteres).
+                  </div>
+                </div>
+
+                <div class="col-12 text-center">
+                  <button
+                    type="button"
+                    id="btn-whatsapp"
+                    class="btn btn-primary rounded-pill px-4 py-2 fw-bold me-2 mb-2"
+                  >
+                    <i class="bi bi-whatsapp me-2"></i>Enviar pelo WhatsApp
+                  </button>
+                  <button
+                    type="button"
+                    id="btn-email"
+                    class="btn btn-outline-primary rounded-pill px-4 py-2 fw-bold mb-2"
+                  >
+                    <i class="bi bi-envelope-fill me-2"></i>Enviar por E-mail
+                  </button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+    <footer class="py-5 border-top bg-superficie" style="border-color: var(--borda) !important;">
+      <div class="container">
+        <div class="row align-items-center justify-content-between g-4 text-center text-md-start">
+
+          <div class="col-12 col-md-auto">
+            <span class="fs-5 fw-bold text-primary">&lt;VinicyusEduardo /&gt;</span>
+            <p class="text-secondary small mt-1 mb-0">Estudante de ADS &amp; Desenvolvedor Front-End</p>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-4 mb-0">
+              <li><a href="#inicio" class="text-secondary small">Início</a></li>
+              <li><a href="#sobre" class="text-secondary small">Sobre</a></li>
+              <li><a href="#projetos" class="text-secondary small">Projetos</a></li>
+              <li><a href="#skills" class="text-secondary small">Skills</a></li>
+              <li><a href="#contato" class="text-secondary small">Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-auto">
+            <div class="d-flex justify-content-center gap-3">
+              <a
+                href="https://github.com/VEMota"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="GitHub"
+                aria-label="GitHub"
+              >
+                <i class="bi bi-github fs-5"></i>
+              </a>
+              <a
+                href="mailto:vinimota@sempreceub.com"
+                class="btn btn-outline-secondary rounded-circle p-2 lh-1"
+                title="E-mail"
+                aria-label="E-mail"
+              >
+                <i class="bi bi-envelope-fill fs-5"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <hr style="border-color: var(--borda);">
+        <p class="text-center text-secondary small mb-0">
+          © 2026 Vinicyus Eduardo De Souza Mota. Feito com <i class="bi bi-heart-fill text-danger mx-1"></i> usando HTML, CSS &amp; Bootstrap.
+        </p>
+      </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
