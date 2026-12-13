@@ -1,0 +1,142 @@
+/* ══════════════════════════════════════════════════════════════════
+   PORTFÓLIO PESSOAL — estilo.css
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ─── VARIÁVEIS DE COR (tema dark + marrom claro / areia) ───────── */
+:root {
+  --cor-primaria:   #d4b483; /* Marrom claro / Areia */
+  --cor-secundaria: #a67c52; /* Marrom terroso suave */
+
+  --fundo:           #12100e;
+  --superficie:      #1c1916;
+  --superficie-alta: #26221e;
+  --borda:           #3b342e;
+
+  --texto:       #f5f2eb;
+  --texto-suave: #a89f91;
+}
+
+/* ─── BASE ──────────────────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ─── CLASSES DE FUNDO E DETALHES AREIA ─────────────────────────── */
+.bg-fundo      { background-color: var(--fundo) !important; }
+.bg-superficie { background-color: var(--superficie) !important; }
+
+.text-areia    { color: var(--cor-primaria) !important; }
+.bg-areia      { background-color: var(--cor-primaria) !important; color: #12100e !important; }
+
+.btn-areia {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: #12100e;
+}
+.btn-areia:hover {
+  background-color: var(--cor-secundaria);
+  border-color: var(--cor-secundaria);
+  color: #ffffff;
+}
+
+.btn-outline-areia {
+  border-color: var(--cor-primaria);
+  color: var(--cor-primaria);
+}
+.btn-outline-areia:hover {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: #12100e;
+}
+
+/* ─── CARDS REUTILIZÁVEIS ───────────────────────────────────────── */
+.card-dark {
+  background-color: var(--superficie-alta);
+}
+
+.card-stat {
+  background-color: var(--fundo);
+  border-color: var(--borda) !important;
+}
+
+.card-skill {
+  background-color: var(--superficie-alta);
+}
+
+.card-footer-dark {
+  background-color: transparent;
+  border-color: var(--borda);
+}
+
+/* ─── NAVBAR ────────────────────────────────────────────────────── */
+.navbar-portfolio {
+  background-color: rgba(18, 16, 14, 0.95) !important;
+  border-bottom: 1px solid var(--borda);
+}
+
+/* ─── HERO ──────────────────────────────────────────────────────── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.foto-perfil {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--cor-primaria);
+}
+
+.hero-nome {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+@media (min-width: 992px) {
+  .foto-perfil { width: 340px; height: 340px; }
+  .hero        { padding-top: 88px; }
+}
+
+@media (max-width: 575px) {
+  .hero-nome { font-size: 2.5rem; }
+}
+
+/* ─── TÍTULO DE SEÇÃO (linha colorida embaixo) ──────────────────── */
+.titulo-secao {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  margin-bottom: 2rem;
+}
+
+.titulo-secao::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 48px; height: 4px;
+  background-color: var(--cor-primaria);
+  border-radius: 99px;
+}
+
+/* ─── TOPO DO CARD DE PROJETO ───────────────────────────────────── */
+.card-topo {
+  height: 160px;
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: rgba(18, 16, 14, 0.85);
+}
+
+/* ─── CAMPO INVÁLIDO ────────────────────────────────────────────── */
+.campo-invalido { border-color: #ff6b6b !important; }
